@@ -1,0 +1,148 @@
+area_key,area,price_band,best_value
+1,Al Barari,4 Premium,Other
+2,Al Barsha First,3 Upper-mid,Other
+3,Al Barshaa South Third,1 Budget,Other
+4,Al Furjan,1 Budget,Other
+5,Al Hebiah Fifth,3 Upper-mid,Other
+6,Al Hebiah First,2 Mid-market,Other
+7,Al Hebiah Fourth,4 Premium,Other
+8,Al Hebiah Sixth,2 Mid-market,Other
+9,Al Jadaf,3 Upper-mid,Other
+10,Al Khail Heights,1 Budget,Other
+11,Al Khairan First,4 Premium,Other
+12,Al Kheeran,1 Budget,Other
+13,Al Kifaf,3 Upper-mid,Other
+14,Al Mamzer,2 Mid-market,Other
+15,Al Merkadh,3 Upper-mid,Other
+16,Al Qusais Industrial Fourth,1 Budget,Other
+17,Al Rowaiyah First,4 Premium,Other
+18,Al Satwa,3 Upper-mid,Other
+19,Al Thanyah Fifth,4 Premium,Other
+20,Al Thanyah Third,3 Upper-mid,Other
+21,Al Waha,1 Budget,Other
+22,Al Wasl,4 Premium,Other
+23,Al Yelayiss 1,3 Upper-mid,Other
+24,Al Yelayiss 2,2 Mid-market,Other
+25,Al Yufrah 1,3 Upper-mid,Other
+26,Arabian Ranches I,2 Mid-market,Other
+27,Arabian Ranches Ii,2 Mid-market,Other
+28,Arabian Ranches Iii,3 Upper-mid,Other
+29,Arjan,2 Mid-market,Other
+30,Barsha Heights,1 Budget,Other
+31,Bluewaters,4 Premium,Other
+32,Bukadra,4 Premium,Other
+33,Burj Khalifa,4 Premium,Other
+34,Business Bay,3 Upper-mid,Other
+35,Business Park,4 Premium,Other
+36,Cherrywoods,2 Mid-market,Other
+37,City Of Arabia,2 Mid-market,Best-value pick
+38,City Walk,4 Premium,Other
+39,Damac Hills,2 Mid-market,Other
+40,Discovery Gardens,1 Budget,Other
+41,Dmcc-Ez2,4 Premium,Other
+42,Down Town Jabal Ali,2 Mid-market,Best-value pick
+43,Dubai Creek Harbour,3 Upper-mid,Other
+44,Dubai Design District,4 Premium,Other
+45,Dubai Golf City,2 Mid-market,Other
+46,Dubai Harbour,4 Premium,Other
+47,Dubai Healthcare City - Phase 1,2 Mid-market,Other
+48,Dubai Healthcare City - Phase 2,3 Upper-mid,Other
+49,Dubai Hills,3 Upper-mid,Other
+50,Dubai Industrial City,2 Mid-market,Other
+51,Dubai Investment Park First,1 Budget,Other
+52,Dubai Investment Park Second,2 Mid-market,Other
+53,Dubai Land Residence Complex,2 Mid-market,Other
+54,Dubai Lifestyle City,2 Mid-market,Other
+55,Dubai Marina,3 Upper-mid,Other
+56,Dubai Maritime City,4 Premium,Other
+57,Dubai Production City,1 Budget,Best-value pick
+58,Dubai Science Park,2 Mid-market,Other
+59,Dubai South,1 Budget,Best-value pick
+60,Dubai Sports City,1 Budget,Other
+61,Dubai Studio City,2 Mid-market,Other
+62,Dubai Water Canal,4 Premium,Other
+63,Dubai Water Front,1 Budget,Other
+64,Emaar South,1 Budget,Other
+65,Emirate Living,2 Mid-market,Other
+66,Falcon City Of Wonders,2 Mid-market,Other
+67,Grand Views,3 Upper-mid,Other
+68,Hadaeq Sheikh Mohammed Bin Rashid,4 Premium,Other
+69,Horizon,3 Upper-mid,Other
+70,International City Ph 1,1 Budget,Other
+71,International City Ph 2 & 3,1 Budget,Best-value pick
+72,Island 2,4 Premium,Other
+73,Jabal Ali First,2 Mid-market,Other
+74,Jabal Ali Industrial Second,2 Mid-market,Other
+75,Jaddaf Waterfront,3 Upper-mid,Other
+76,Jumeirah Beach Residence,2 Mid-market,Other
+77,Jumeirah First,4 Premium,Other
+78,Jumeirah Golf,2 Mid-market,Other
+79,Jumeirah Heights,4 Premium,Other
+80,Jumeirah Lakes Towers,2 Mid-market,Other
+81,Jumeirah Living,4 Premium,Other
+82,Jumeirah Park,4 Premium,Other
+83,Jumeirah Second,4 Premium,Other
+84,Jumeirah Village Circle,2 Mid-market,Other
+85,Jumeirah Village Triangle,2 Mid-market,Other
+86,La Mer,4 Premium,Other
+87,Living Legends,1 Budget,Other
+88,Liwan,1 Budget,Other
+89,Liwan 2,1 Budget,Other
+90,Madinat Al Mataar,2 Mid-market,Other
+91,Madinat Dubai Almelaheyah,4 Premium,Other
+92,Madinat Hind 4,1 Budget,Other
+93,Majan,2 Mid-market,Other
+94,Marsa Dubai,4 Premium,Other
+95,Mbr District 1,3 Upper-mid,Other
+96,Mbr District 7,3 Upper-mid,Other
+97,Me'Aisem First,4 Premium,Other
+98,Meydan Avenue,2 Mid-market,Other
+99,Meydan One,3 Upper-mid,Other
+100,Mina Rashid,3 Upper-mid,Other
+101,Mira,1 Budget,Other
+102,Mirdif,1 Budget,Other
+103,Motor City,2 Mid-market,Best-value pick
+104,Mudon,1 Budget,Other
+105,Muhaisanah First,1 Budget,Other
+106,Nad Al Hamar,1 Budget,Other
+107,Nad Al Sheba Gardens,3 Upper-mid,Other
+108,Nad Al Shiba First,3 Upper-mid,Other
+109,Palm Deira,4 Premium,Other
+110,Palm Jabal Ali,4 Premium,Other
+111,Palm Jumeirah,4 Premium,Other
+112,Palmarosa,1 Budget,Other
+113,Pearl Jumeira,4 Premium,Other
+114,Ras Al Khor Industrial First,3 Upper-mid,Other
+115,Rega Al Buteen,1 Budget,Other
+116,Remraam,1 Budget,Other
+117,Rukan,1 Budget,Other
+118,Saih Shuaib 1,3 Upper-mid,Other
+119,Saih Shuaib 2,2 Mid-market,Other
+120,Sama Al Jadaf,3 Upper-mid,Other
+121,Serena,1 Budget,Other
+122,Silicon Oasis,1 Budget,Other
+123,Sobha Heartland,3 Upper-mid,Other
+124,Sufouh Gardens,3 Upper-mid,Other
+125,Sustainable City,3 Upper-mid,Other
+126,Tecom Site A,4 Premium,Other
+127,Tecom Site D,4 Premium,Other
+128,The Field,2 Mid-market,Other
+129,The Greens,3 Upper-mid,Other
+130,The Lakes,3 Upper-mid,Other
+131,The Valley,1 Budget,Other
+132,The World,3 Upper-mid,Other
+133,Tilal Al Ghaf,3 Upper-mid,Other
+134,Town Square,1 Budget,Other
+135,Trade Center First,4 Premium,Other
+136,Trade Center Second,2 Mid-market,Other
+137,Um Suqaim Third,4 Premium,Other
+138,Villanova,2 Mid-market,Other
+139,Wadi Al Safa 2,1 Budget,Other
+140,Wadi Al Safa 3,3 Upper-mid,Other
+141,Wadi Al Safa 4,3 Upper-mid,Other
+142,Wadi Al Safa 5,2 Mid-market,Other
+143,Wadi Al Safa 7,1 Budget,Other
+144,Warsan First,1 Budget,Other
+145,Warsan Fourth,1 Budget,Other
+146,Zaabeel First,4 Premium,Other
+147,Zaabeel Second,4 Premium,Other

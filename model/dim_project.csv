@@ -1,0 +1,2514 @@
+project_key,project,nearest_metro,nearest_mall,nearest_landmark,near_metro
+1,08 Life Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2,09 Life Residences,Unknown,Unknown,Unknown,No
+3,1 Residences,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+4,10 Oxford By Iman,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+5,105 Residences By Kamdar,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+6,11 Hills Park,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+7,113 Residences,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+8,15 Cascade,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+9,15 Northside,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+10,161 Jumeirah Lane,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+11,17 Icon Bay,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+12,171 Garden Heights,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+13,1Wood Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+14,1Wood Residence 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+15,2020 Marquis,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+16,23 Marina,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+17,241 Waterside,Unknown,Unknown,Unknown,No
+18,27 East End Garden Residences By Mirha Homes Real Estate Development,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+19,29 Boulevard,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+20,310 Riverside Crescent,Unknown,Unknown,Unknown,No
+21,311 Boulevard By Bam Eskan,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+22,320 Riverside Crescent,Unknown,Unknown,Unknown,No
+23,330 Riverside Crescent,Unknown,Unknown,Unknown,No
+24,340 Riverside Crescent,Unknown,Unknown,Unknown,No
+25,350 Riverside Crescent,Unknown,Unknown,Unknown,No
+26,360 Riverside Crescent,Unknown,Unknown,Unknown,No
+27,368 Park Ln,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+28,399 Hills Park B,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+29,48 Parkside,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+30,4B Living,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+31,5242,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+32,555 Park Views,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+33,7 Park Central By Meteora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+34,7 West Villas,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+35,77S,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+36,99 Park Place,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+37,997 Residences By Reef Luxury Development,Unknown,Unknown,Unknown,No
+38,999 Residences By Reef Luxury Development,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+39,A 99,Unknown,Unknown,Img World Adventures,No
+40,Aark Residences,Unknown,Unknown,Img World Adventures,No
+41,Ab Cavalier,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+42,Aba Lux Living,Marina Towers,Marina Mall,Burj Al Arab,Yes
+43,Acacia At Park Heights,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+44,Aces Chateau,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+45,Act One | Act Two,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+46,Address Grand Downtown,Unknown,Unknown,Unknown,No
+47,Address Residences L Dubai Creek Harbour,Unknown,Unknown,Unknown,No
+48,Address Residences L Dubai Hills Estate,Unknown,Unknown,Unknown,No
+49,Address Residences Zabeel,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+50,Address The Bay,Unknown,Unknown,Unknown,No
+51,Adeba Azizi,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+52,Adhara Star,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+53,Aeon,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+54,Aero 1,Unknown,Unknown,Unknown,No
+55,Aeternitas Tower,Marina Towers,Marina Mall,Burj Al Arab,Yes
+56,Ag 7Even,Unknown,Unknown,Img World Adventures,No
+57,Ag 9Ine,Unknown,Unknown,Img World Adventures,No
+58,Ag Ark Tower,Unknown,Unknown,Img World Adventures,No
+59,Ag Aum Residence,Unknown,Unknown,Img World Adventures,No
+60,Ag Central,Unknown,Unknown,Img World Adventures,No
+61,Ag Square,Unknown,Unknown,Img World Adventures,No
+62,Ag Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+63,Agua Residences By Citi Developers - Tower 1,Unknown,Unknown,Unknown,No
+64,Agua Residences By Citi Developers - Tower 2,Unknown,Unknown,Unknown,No
+65,Ahad Residences,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+66,Ajmal Sarah,Unknown,Unknown,Img World Adventures,No
+67,Akala Hotels And Residences,Financial Centre,Dubai Mall,Burj Khalifa,Yes
+68,Al Andalus Phase 2,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+69,Al Burooj Residence 1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+70,Al Ezz Tower By Abualnaga,Unknown,Unknown,Unknown,No
+71,Al Falak Residence,Unknown,Unknown,Img World Adventures,No
+72,Al Fouad,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+73,Al Habtoor City,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+74,Al Habtoor Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+75,Al Haseen Residence,Unknown,Unknown,Dubai Parks And Resorts,No
+76,Al Haseen Residence 3,Unknown,Unknown,Dubai Parks And Resorts,No
+77,Al Haseen Residence 4,Unknown,Unknown,Dubai Parks And Resorts,No
+78,Al Haseen Residence 5,Unknown,Unknown,Dubai Parks And Resorts,No
+79,Al Helal Al Zahaby  2,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+80,Al Helal Al Zahaby 3,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+81,Al Helal Al Zahaby Building,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+82,Al Jawhara Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+83,Al Jawzaa,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+84,Al Jazi - Madinat Jumeriah Living,Unknown,Unknown,Unknown,No
+85,Al Khail Heights,Noor Bank Metro Station,Dubai Mall,Downtown Dubai,Yes
+86,Al Manarah Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+87,Al Seef Ii,Damac Properties,Marina Mall,Burj Al Arab,Yes
+88,Al Serh Residences 11 By Asak Real Estate Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+89,Al Vista,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+90,Al Waha,Unknown,Unknown,Motor City,No
+91,Al Waleed Garden 2,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+92,Al Waleed W.S 1,Unknown,Unknown,Unknown,No
+93,Alandalus,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+94,Alandalus Building D,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+95,Alandalus Building E,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+96,Alandalus Building G,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+97,Alba,Unknown,Unknown,Img World Adventures,No
+98,Alba Tower,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+99,Albarari Ixora Villas,Unknown,Unknown,Unknown,No
+100,Albero,Unknown,Unknown,Unknown,No
+101,Albero By Oro24,Unknown,Unknown,Unknown,No
+102,Alcove,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+103,Alder At Park Five,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+104,Alef Noon Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+105,Alexis Tower,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+106,Alfal Residences,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+107,Aliva Green,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+108,All Seasons Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+109,Allegro Park By Mill Hill Riviera Development,Unknown,Unknown,Unknown,No
+110,Allegro Residences,Unknown,Unknown,Unknown,No
+111,Allura Residences By Citi Developers,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+112,Alma Gardens,Unknown,Unknown,Unknown,No
+113,Alma-2,Unknown,Unknown,Motor City,No
+114,Almaan 101,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+115,Almaara Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+116,Alseef I,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+117,Alshera Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+118,Alta View Skyhomes,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+119,Altai Tower,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+120,Altair 52,Unknown,Unknown,Expo 2020 Site,No
+121,Altan,Unknown,Unknown,Unknown,No
+122,Altia One,Unknown,Unknown,Unknown,No
+123,Altia Residence,Unknown,Unknown,Img World Adventures,No
+124,Alton,Unknown,Unknown,Unknown,No
+125,Altus,Unknown,Unknown,Unknown,No
+126,Amaal 8,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+127,Amal Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+128,Amali Island,Noor Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+129,Amalia Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+130,Amara,Unknown,Unknown,Unknown,No
+131,Amaranta 2,Unknown,Unknown,Img World Adventures,No
+132,Amazonia,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+133,Amethyst By Siroya,Unknown,Unknown,Img World Adventures,No
+134,Ananda Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+135,Antalya By Karma,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+136,Api- Barsha Residential Tower,Sharaf Dg Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+137,Aquora By Casa Vista Development,Unknown,Unknown,Unknown,No
+138,Ar Ii - Reem Community,Unknown,Unknown,Motor City,No
+139,Ar Ii Camelia,Unknown,Unknown,Motor City,No
+140,Ar Ii Camelia 2,Unknown,Unknown,Motor City,No
+141,Arabain Ranches Lll - Bliss,Unknown,Unknown,Unknown,No
+142,Arabella 2 - Townhouses At Mudon,Unknown,Unknown,Dubai Cycling Course,No
+143,Arabian Gate,Unknown,Unknown,Img World Adventures,No
+144,Arabian Ranches Iii - Joy,Unknown,Unknown,Hamdan Sports Complex,No
+145,Arabian Ranches Iii - Spring,Unknown,Unknown,Hamdan Sports Complex,No
+146,Arabian Ranches Iii - Sun,Unknown,Unknown,Global Village,No
+147,Arabian Ranches Lll - Anya,Unknown,Unknown,Unknown,No
+148,Arabian Ranches Lll - Anya 2,Unknown,Unknown,Unknown,No
+149,Arabian Ranches Lll - Bliss 2,Unknown,Unknown,Unknown,No
+150,Arabian Ranches Lll - June,Unknown,Unknown,Unknown,No
+151,Arabian Ranches Lll - June 2,Unknown,Unknown,Unknown,No
+152,Arabian Ranches Lll - May,Unknown,Unknown,Unknown,No
+153,Arabian Ranches Lll - Raya,Unknown,Unknown,Unknown,No
+154,Arabian Ranches Lll - Ruba,Unknown,Unknown,Hamdan Sports Complex,No
+155,Arancia Yards 2 By Beyond,Unknown,Unknown,Unknown,No
+156,Arancia Yards By Beyond,Unknown,Unknown,Unknown,No
+157,Aras Heights,Unknown,Unknown,Img World Adventures,No
+158,Aras Residence,Unknown,Unknown,Img World Adventures,No
+159,Arbor View,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+160,Arena Apartments,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+161,Aria,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+162,Aria By Beyond,Unknown,Unknown,Unknown,No
+163,Arib Collection,Unknown,Unknown,Unknown,No
+164,Arisha Terraces,Dubai Internet City,Unknown,Motor City,Yes
+165,Arista One,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+166,Aristo,Unknown,Unknown,Unknown,No
+167,Arka Enclave Residences,Unknown,Unknown,Unknown,No
+168,Arlington Park By Majid,Unknown,Unknown,Img World Adventures,No
+169,Arlington Park Ii By Majid,Unknown,Unknown,Img World Adventures,No
+170,Arlo,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+171,Armada Towers,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+172,Art Bay East,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+173,Art Bay West,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+174,Art House Hills By Adaan And Tuscany,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+175,Art House Private Residences By Viva,Unknown,Unknown,Unknown,No
+176,Arthouse Residences Tower A By Aviaan,Unknown,Unknown,Unknown,No
+177,Artistry One Residences,Unknown,Unknown,Unknown,No
+178,Artistry Two Residences,Unknown,Unknown,Unknown,No
+179,Arya Residences By Citi Developers,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+180,Aryam Tower By Abu Alnaga,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+181,Aryene Greens,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+182,Asayel At Madinat Jumeirah Living,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+183,Ascot Residences,Unknown,Unknown,Dubai Cycling Course,No
+184,Ashley Hills,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+185,Ashton Park Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+186,Ashton Park Residences The Second,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+187,Ashwood Residences By Skyland Horizons Real Estate Development,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+188,Aspirz By Danube,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+189,Astoria Residnece,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+190,Astra Residences,Unknown,Unknown,Unknown,No
+191,Atelis At D3,Unknown,Unknown,Unknown,No
+192,Athlon By Al Dar 1,Unknown,Unknown,Unknown,No
+193,Athlon By Al Dar 2,Unknown,Unknown,Unknown,No
+194,Augusta,Unknown,Unknown,Unknown,No
+195,Aum 99 Residences,Unknown,Unknown,Img World Adventures,No
+196,Aura,Unknown,Unknown,Unknown,No
+197,Aura By Grovy,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+198,Aura Elegance,Unknown,Unknown,Img World Adventures,No
+199,Aura Elite,Unknown,Unknown,Img World Adventures,No
+200,Aura Prestige,Unknown,Unknown,Img World Adventures,No
+201,Aurea,Unknown,Unknown,Unknown,No
+202,Aurelia Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+203,Auresta Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+204,Avana Residences By Deca Real Estate Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+205,Avanos,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+206,Avant Garde Residences By Skyline,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+207,Avant Garde Residences Ii By Skyline,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+208,Avanti Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+209,Avarra By Palace,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+210,Aveline Residences By Citi Developers,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+211,Avelon Boulevard,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+212,Avenew888 - Modo,Unknown,Unknown,Unknown,No
+213,Avenew888-Loom,Unknown,Unknown,Unknown,No
+214,Avenue Park Towers,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+215,Avenue Park Towers Ii,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+216,Avenue Residence 2,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+217,Avenue Residence 4,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+218,Avenue Residence 5,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+219,Avenue Residence 6,Unknown,Unknown,Unknown,No
+220,Avenue Residence 7 By Nabni,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+221,Avenue Residence 8,Unknown,Unknown,Unknown,No
+222,Avenue Residence1,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+223,Avida Residences,Unknown,Unknown,Unknown,No
+224,Avion Residence,Unknown,Unknown,Unknown,No
+225,Avonlea,Unknown,Unknown,Unknown,No
+226,Axis  Residences 1,Unknown,Unknown,Img World Adventures,No
+227,Axis Residences 2,Unknown,City Centre Mirdif,Img World Adventures,No
+228,Axis Residences 3,Unknown,City Centre Mirdif,Img World Adventures,No
+229,Axis Residences 4,Unknown,City Centre Mirdif,Img World Adventures,No
+230,Axis Residences 5,Unknown,Unknown,Img World Adventures,No
+231,Axis Residences 6,Unknown,Unknown,Img World Adventures,No
+232,Axis Residences 8,Unknown,Unknown,Img World Adventures,No
+233,Axis Silver,Unknown,Unknown,Img World Adventures,No
+234,Ayaan Heights I,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+235,"Ayami Residence, By Ayat Development",Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+236,Ayamore Residence,Unknown,Unknown,Unknown,No
+237,Aykon City 2,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+238,Aykon City 3,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+239,Azha Downtown Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+240,Azha Millennium Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+241,Azizi  Riviera 34,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+242,Azizi Aliyah Residences,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+243,Azizi Amber,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+244,Azizi Amir,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+245,Azizi Aura Residences,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+246,Azizi Central,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+247,Azizi David,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+248,Azizi Farishta Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+249,Azizi Gabriel,Unknown,Unknown,Unknown,No
+250,Azizi Gardens,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+251,Azizi Grand,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+252,Azizi Greenfield,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+253,Azizi Leily,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+254,Azizi Lina,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+255,Azizi Milan 18,Unknown,Unknown,Img World Adventures,No
+256,Azizi Milan 20,Unknown,Unknown,Img World Adventures,No
+257,Azizi Milan 28,Unknown,Unknown,Img World Adventures,No
+258,Azizi Milan 30,Unknown,Unknown,Unknown,No
+259,Azizi Milan 51,Unknown,Unknown,Img World Adventures,No
+260,Azizi Milan 53,Unknown,Unknown,Img World Adventures,No
+261,Azizi Milan 55,Unknown,Unknown,Img World Adventures,No
+262,Azizi Milan 9,Unknown,Unknown,Img World Adventures,No
+263,Azizi Milan Heights,Unknown,Unknown,Img World Adventures,No
+264,Azizi Mirage 1,Dubai Internet City,Unknown,Motor City,Yes
+265,Azizi Noura,Unknown,Unknown,Unknown,No
+266,Azizi Park Avenue,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+267,Azizi Riviera 1,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+268,Azizi Riviera 10,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+269,Azizi Riviera 11,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+270,Azizi Riviera 12,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+271,Azizi Riviera 13,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+272,Azizi Riviera 14,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+273,Azizi Riviera 15,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+274,Azizi Riviera 16,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+275,Azizi Riviera 17,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+276,Azizi Riviera 18,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+277,Azizi Riviera 19,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+278,Azizi Riviera 2,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+279,Azizi Riviera 20,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+280,Azizi Riviera 21,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+281,Azizi Riviera 22,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+282,Azizi Riviera 23,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+283,Azizi Riviera 24,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+284,Azizi Riviera 25,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+285,Azizi Riviera 26,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+286,Azizi Riviera 27,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+287,Azizi Riviera 28,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+288,Azizi Riviera 29,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+289,Azizi Riviera 3,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+290,Azizi Riviera 30,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+291,Azizi Riviera 31,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+292,Azizi Riviera 32,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+293,Azizi Riviera 33,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+294,Azizi Riviera 35,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+295,Azizi Riviera 36,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+296,Azizi Riviera 37,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+297,Azizi Riviera 38,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+298,Azizi Riviera 39,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+299,Azizi Riviera 4,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+300,Azizi Riviera 40,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+301,Azizi Riviera 41,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+302,Azizi Riviera 42,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+303,Azizi Riviera 43,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+304,Azizi Riviera 44,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+305,Azizi Riviera 45,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+306,Azizi Riviera 46,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+307,Azizi Riviera 47,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+308,Azizi Riviera 48,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+309,Azizi Riviera 49,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+310,Azizi Riviera 5,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+311,Azizi Riviera 50,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+312,Azizi Riviera 55,Unknown,Unknown,Unknown,No
+313,Azizi Riviera 58,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+314,Azizi Riviera 59,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+315,Azizi Riviera 6,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+316,Azizi Riviera 61,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+317,Azizi Riviera 63,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+318,Azizi Riviera 65,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+319,Azizi Riviera 66,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+320,Azizi Riviera 67,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+321,Azizi Riviera 68,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+322,Azizi Riviera 69,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+323,Azizi Riviera 7,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+324,Azizi Riviera 8,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+325,Azizi Riviera 9,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+326,Azizi Riviera Azure,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+327,Azizi Riviera Beachfront,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+328,Azizi Riviera Reve,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+329,Azizi Rose,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+330,Azizi Ruby,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+331,Azizi Samia Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+332,Azizi Shaista Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+333,Azizi Venice 1,Unknown,Unknown,Unknown,No
+334,Azizi Venice 10,Unknown,Unknown,Unknown,No
+335,Azizi Venice 11,Unknown,Unknown,Unknown,No
+336,Azizi Venice 12,Unknown,Unknown,Unknown,No
+337,Azizi Venice 13,Unknown,Unknown,Unknown,No
+338,Azizi Venice 14,Unknown,Unknown,Unknown,No
+339,Azizi Venice 15,Unknown,Unknown,Unknown,No
+340,Azizi Venice 16,Unknown,Unknown,Unknown,No
+341,Azizi Venice 2,Unknown,Unknown,Unknown,No
+342,Azizi Venice 3,Unknown,Unknown,Unknown,No
+343,Azizi Venice 4,Unknown,Unknown,Unknown,No
+344,Azizi Venice 5,Unknown,Unknown,Unknown,No
+345,Azizi Venice 6,Unknown,Unknown,Unknown,No
+346,Azizi Venice 7,Unknown,Unknown,Unknown,No
+347,Azizi Venice 8,Unknown,Unknown,Unknown,No
+348,Azizi Venice 9,Unknown,Unknown,Unknown,No
+349,Azizi Vista,Dubai Internet City,Unknown,Motor City,Yes
+350,Azizi Wares,Unknown,Unknown,Unknown,No
+351,Azizi Zain,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+352,Azizi. Daisy,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+353,Azizi. Feirouz,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+354,Azizi. Freesia,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+355,Azizi. Iris,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+356,Azizi. Liatris,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+357,Azizi. Orchid,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+358,Azizi. Tulip,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+359,Azizi. Yasamine,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+360,Azra Residence,Unknown,Unknown,Unknown,No
+361,Azura Residences,Palm Deira Metro Stations,Dubai Mall,Dubai International Airport,Yes
+362,Azure Residence,Knowledge Village,Marina Mall,Burj Al Arab,Yes
+363,Azurline Residences By Maas Developers,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+364,"Baccarat Hotel And Residences, Dubai",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+365,Badra Phase 1,Uae Exchange Metro Station,Unknown,Dubai Parks And Resorts,Yes
+366,Bahwan Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+367,Bali Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+368,Balqis Residence,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+369,Banyan Tree Residences Hillside Dubai,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+370,Barari Palace,Unknown,Unknown,Img World Adventures,No
+371,Barari Parks By Bahat,Unknown,Unknown,Unknown,No
+372,Barari Parkview By Al Mawared,Unknown,Unknown,Img World Adventures,No
+373,Barari Views,Unknown,Unknown,Img World Adventures,No
+374,Bararigate By Ade,Unknown,Unknown,Img World Adventures,No
+375,Bay Central West & Central Towers,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+376,Bay Grove Residences B - Dubai Islands,Unknown,Unknown,Unknown,No
+377,Bay Grove Residences C - Dubai Islands,Unknown,Unknown,Unknown,No
+378,Bay Grove Residences D - Dubai Islands,Unknown,Unknown,Unknown,No
+379,"Bay Grove Residences, Dubai Islands",Unknown,Unknown,Unknown,No
+380,Bay Residences Dubai Islands,Unknown,Unknown,Unknown,No
+381,Bay Square,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+382,Bay'S Edge,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+383,Bayline,Unknown,Unknown,Unknown,No
+384,Bayside Residence,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+385,Baystar By Vida,Unknown,Unknown,Unknown,No
+386,Bayview,Unknown,Unknown,Unknown,No
+387,Bayview Boulevard,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+388,Bayz 101 By Danube,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+389,Bayz 102 By Danube,Unknown,Unknown,Unknown,No
+390,Bayz Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+391,Beach Isle,Unknown,Unknown,Unknown,No
+392,Beach Mansion,Unknown,Unknown,Unknown,No
+393,Beach Oasis 2,Dubai Internet City,Unknown,Motor City,Yes
+394,Beach Residences Dubai Islands,Unknown,Unknown,Unknown,No
+395,Beach Vista,Unknown,Unknown,Unknown,No
+396,Beach Walk Grand 2 By Imtiaz,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+397,Beach Walk Grand By Imtiaz,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+398,Beach Walk Residences 1,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+399,Beach Walk Residences 2,Unknown,Unknown,Unknown,No
+400,Beach Walk Residences 3 By Imtiaz,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+401,Beach Walk Residences 4 By Imtiaz,Unknown,Unknown,Unknown,No
+402,Beachfront Gates 2,Unknown,Unknown,Unknown,No
+403,Beachgate By Address,Unknown,Unknown,Unknown,No
+404,Belgravia,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+405,Belgravia 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+406,Belgravia Gardens,Unknown,Unknown,Img World Adventures,No
+407,Belgravia Heights I,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+408,Belgravia Heights Ii,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+409,Belgravia Iii,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+410,Belgravia Square,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+411,Bella Rose,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+412,Bellavion By Sunrise,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+413,Belle Reve By Zimaya,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+414,Belle Vie By Zimaya,Unknown,Unknown,Unknown,No
+415,Bellevue Towers,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+416,Belmont Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+417,Belmore Residences,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+418,Belvedere,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+419,Berkeley Place,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+420,Berkeley Square By Prestige One,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+421,Berkshire Park,Unknown,Unknown,Unknown,No
+422,Bermuda Views,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+423,Beverly Boulevard,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+424,Beverly Crown,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+425,Beverly Gardens By Aa And Hmb Real Estate Development,Unknown,Unknown,Unknown,No
+426,Beverly Grande,Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+427,Beverly Park,Unknown,Unknown,Img World Adventures,No
+428,Beverly Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+429,Beverly Residence 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+430,Bhuvi Residence,Unknown,Unknown,Unknown,No
+431,Bianca,Unknown,Unknown,Img World Adventures,No
+432,Binghatti Amber,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+433,Binghatti Amberhall,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+434,Binghatti Apartments,Unknown,Unknown,Img World Adventures,No
+435,Binghatti Apex,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+436,Binghatti Aquarise,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+437,Binghatti Aurora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+438,Binghatti Avenue,Healthcare City Metro Station,Dubai Mall,Downtown Dubai,Yes
+439,Binghatti Azure,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+440,Binghatti Canal,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+441,Binghatti Circle,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+442,Binghatti Corner,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+443,Binghatti Creek,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+444,Binghatti Crescent,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+445,Binghatti Crest,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+446,Binghatti Cullinan,Al Jadaf Metro Station,Dubai Mall,Burj Khalifa,Yes
+447,Binghatti Elite,Unknown,Unknown,Unknown,No
+448,Binghatti Emerald,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+449,Binghatti Etherea,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+450,Binghatti Flare 01,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+451,Binghatti Flare 02,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+452,Binghatti Galaxy,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+453,Binghatti Gardenia,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+454,Binghatti Gate,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+455,Binghatti Gateway,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+456,Binghatti Gems,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+457,Binghatti Ghost,Unknown,Unknown,Unknown,No
+458,Binghatti Grove,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+459,Binghatti Haven,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+460,Binghatti Heights,Unknown,Unknown,Unknown,No
+461,Binghatti Hillcrest,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+462,Binghatti Hills,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+463,Binghatti Hillside,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+464,Binghatti Hillviews,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+465,Binghatti House,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+466,Binghatti Ivory,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+467,Binghatti Jasmine,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+468,Binghatti Lavender,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+469,Binghatti Luna,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+470,Binghatti Luxuria,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+471,Binghatti Mirage,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+472,Binghatti Moonlight,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+473,Binghatti Nova,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+474,Binghatti Onyx,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+475,Binghatti Orchid,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+476,Binghatti Phantom,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+477,Binghatti Phoenix,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+478,Binghatti Pinnacle,Healthcare City Metro Station,Dubai Mall,Downtown Dubai,Yes
+479,Binghatti Point,Unknown,Unknown,Img World Adventures,No
+480,Binghatti Rose,Unknown,Unknown,Unknown,No
+481,Binghatti Royale,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+482,Binghatti Ruby,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+483,Binghatti Skyblade,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+484,Binghatti Skyflame 1,Unknown,Unknown,Img World Adventures,No
+485,Binghatti Skyflame 2,Unknown,Unknown,Img World Adventures,No
+486,Binghatti Skyhall,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+487,Binghatti Skyrise,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+488,Binghatti Skyterraces,Unknown,Unknown,Unknown,No
+489,Binghatti Spectre,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+490,Binghatti Starfall,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+491,Binghatti Starlight,Unknown,Unknown,Unknown,No
+492,Binghatti Stars,Unknown,Unknown,Img World Adventures,No
+493,Binghatti Titania,Unknown,Unknown,Img World Adventures,No
+494,Binghatti Tulip,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+495,Binghatti Twilight,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+496,Binghatti Venus,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+497,Binghatti Views,Unknown,Unknown,Img World Adventures,No
+498,Binghatti Vintage,Unknown,Unknown,Img World Adventures,No
+499,Binghatti Wraith,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+500,Bling Avenue 1,Unknown,Unknown,Expo 2020 Site,No
+501,Bliss Homes,Unknown,Unknown,Img World Adventures,No
+502,Bliss Tower,Unknown,Unknown,Img World Adventures,No
+503,Bloom Heights,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+504,Bloom Towers,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+505,Blossom 40,Unknown,Unknown,Img World Adventures,No
+506,Blossom 76 By Tranquil,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+507,Blue Marina Residence By Shakirov Developments,Unknown,Unknown,Unknown,No
+508,Blue Wave,Unknown,Unknown,Img World Adventures,No
+509,Bluewaters Bay,Unknown,Unknown,Unknown,No
+510,Bluewaters Residences,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+511,Blvd Crescent,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+512,Blvd Heights,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+513,Bond Enclave,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+514,Bond Living,Unknown,Unknown,Unknown,No
+515,Bonds Avenue Residences,Unknown,Unknown,Unknown,No
+516,Bonnington Tower Hotel & Residence Dubai,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+517,Botanica,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+518,Bottega Nove By Lalav,Unknown,Unknown,Img World Adventures,No
+519,Boulevard Park 1,Unknown,Unknown,Unknown,No
+520,Boulevard Park 2,Unknown,Unknown,Unknown,No
+521,Boulevard Point,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+522,Boutique 23,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+523,Boutique Xll,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+524,Breez By Danube,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+525,Bugatti Residences By Binghatti,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+526,Burj Al Nujoom,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+527,Burj Binghatti Jacob & Co. Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+528,Burj Crown,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+529,Burj Khalifa Towers,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+530,Burj Pacific,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+531,Burj Royale,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+532,Burj View Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+533,Burj Views,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+534,Burj Vista,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+535,Butterfly,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+536,California 2 By Sd,Unknown,Unknown,Unknown,No
+537,California By Sd,Unknown,Unknown,Unknown,No
+538,California Residences,Unknown,Unknown,Unknown,No
+539,California Village,Unknown,Unknown,Unknown,No
+540,Calisi,Unknown,Unknown,Expo 2020 Site,No
+541,Camden,Unknown,Unknown,Unknown,No
+542,Canal Crown,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+543,Canal Crown 2,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+544,Canal Front Residences Cf1 & Cf2,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+545,Canal Front Residences-Cf3&Cf4,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+546,Canal Front Residences-Cf5&Cf6,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+547,Canal Front Residences-Cf7 & Cf8 & Cf9,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+548,Canal Heights,Unknown,Unknown,Unknown,No
+549,Canal Heights 2,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+550,Canal Residence West (Phase 1),Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+551,Canal Residence West 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+552,Capital Bay  A,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+553,Capital Bay B,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+554,Capital Horizon Terraces,Unknown,Unknown,Unknown,No
+555,Cappadocia,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+556,Capria East,Unknown,Unknown,Unknown,No
+557,Capria West,Unknown,Unknown,Unknown,No
+558,Casa Ahs,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+559,Casa Aura Residence,Unknown,Unknown,Unknown,No
+560,Casa Canal,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+561,Casa Flores And Eden Apartments,Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+562,Casa Vista Residence By Golden Woods,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+563,Castleton,Unknown,Unknown,Unknown,No
+564,Catch Residences By Igo,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+565,Cavalli Casa Tower,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+566,Cavara 42,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+567,Cavara Central,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+568,Cavara Circle,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+569,Cavendish Square,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+570,Cayan Tower,Marina Towers,Marina Mall,Burj Al Arab,Yes
+571,Celadon,Unknown,Unknown,Unknown,No
+572,Celestara Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+573,Celeste,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+574,Celeste By Westar,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+575,Celeste Heights By Zimaya Properties,Unknown,Unknown,Unknown,No
+576,Celestia,Unknown,Unknown,Expo 2020 Site,No
+577,Celesto Tower,Unknown,Unknown,Unknown,No
+578,Celesto Tower 2,Unknown,Unknown,Img World Adventures,No
+579,Celesto Tower 3,Unknown,Unknown,Img World Adventures,No
+580,Celia Gardens,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+581,Celia Heights,Unknown,Unknown,Img World Adventures,No
+582,Celia Homes,Unknown,Unknown,Unknown,No
+583,Celia Residence,Unknown,Unknown,Motor City,No
+584,Celine By Vision,Unknown,Unknown,Img World Adventures,No
+585,Cello Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+586,Central Park At City Walk -Building 1,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+587,Central Park Plaza,Unknown,Unknown,Unknown,No
+588,Centrium Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+589,Centurion Residence,Unknown,Unknown,Sports City Swimming Academy,No
+590,Century,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+591,Chaimaa Avenue,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+592,Chaimaa Avenue 2,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+593,Chaimaa Premiere,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+594,Champions Tower1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+595,Chapter 01 By Newbury Developments,Unknown,Unknown,Unknown,No
+596,Chelsea Gardens,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+597,Chelsea Residences 2 By Damac,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+598,Chelsea Residences By Damac,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+599,Cherrywoods,Unknown,Unknown,Dubai Cycling Course,No
+600,Chic Tower,Unknown,Unknown,Unknown,No
+601,Chorisia 2 Villas,Unknown,Unknown,Unknown,No
+602,Churchill Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+603,Cilia,Unknown,Unknown,Unknown,No
+604,City Apartments,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+605,City Center Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+606,City View Dubai Hills Residences,Unknown,Unknown,Unknown,No
+607,City Walk Crestlane 1,Unknown,Unknown,Unknown,No
+608,City Walk Crestlane 2,Unknown,Unknown,Unknown,No
+609,City Walk Crestlane 3,Unknown,Unknown,Unknown,No
+610,City Walk Crestlane 4,Unknown,Unknown,Unknown,No
+611,City Walk Crestlane 5,Unknown,Unknown,Unknown,No
+612,City Walk Northline 1,Unknown,Unknown,Unknown,No
+613,City Walk Northline 2,Unknown,Unknown,Unknown,No
+614,Claren 1,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+615,Classic Apartments,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+616,Claydon House By Ellington,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+617,Clayton Residency,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+618,Clearpoint,Unknown,Unknown,Unknown,No
+619,Cloud Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+620,Club Drive,Unknown,Unknown,Unknown,No
+621,Club Place,Unknown,Unknown,Unknown,No
+622,Club Villas,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+623,Club Villas At Dubai Hills,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+624,Club Vista Mare,Knowledge Village,Marina Mall,Burj Al Arab,Yes
+625,Coastal Haven By Prestige Harbour Real Estate Development,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+626,Collective,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+627,Collective 2.0,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+628,Como Residences,Unknown,Unknown,Unknown,No
+629,Concept 7 Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+630,Concorde Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+631,Condor Golf Links 18,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+632,Continental Tower,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+633,Coral By Vision,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+634,Coral Isle Residences,Unknown,Unknown,Unknown,No
+635,Coral Reef,Unknown,Unknown,Unknown,No
+636,Coral Residence,Unknown,Unknown,Img World Adventures,No
+637,Cordoba Palace,Unknown,Unknown,Img World Adventures,No
+638,Cotier House 1 By Imtiaz,Unknown,Unknown,Unknown,No
+639,Cotier House 2 By Imtiaz,Unknown,Unknown,Unknown,No
+640,Courtyard One,Unknown,Unknown,Expo 2020 Site,No
+641,Cove Boulevard By Imtiaz,Unknown,Unknown,Img World Adventures,No
+642,Cove Edition Residence 1 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+643,Cove Edition Residence 2 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+644,Cove Edition Residence 3 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+645,Cove Edition Residence 4 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+646,Cove Edition Residence 5 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+647,Cove Edition Residence 6 By Imtiaz,Unknown,Unknown,Img World Adventures,No
+648,Cove Grand Residence By Imtiaz,Unknown,Unknown,Unknown,No
+649,Cove Living Residence By Imtiaz,Unknown,Unknown,Img World Adventures,No
+650,Coventry 2,Unknown,Unknown,Unknown,No
+651,Coventry 49,Unknown,Unknown,Expo 2020 Site,No
+652,Coventry 66,Unknown,Unknown,Expo 2020 Site,No
+653,Coventry Centro,Unknown,Unknown,Dubai Parks And Resorts,No
+654,Coventry Cove,Unknown,Unknown,Dubai Parks And Resorts,No
+655,Coventry Curve,Unknown,Unknown,Dubai Parks And Resorts,No
+656,Coventry Gardens,Unknown,Unknown,Img World Adventures,No
+657,Coventry Living,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+658,Coventry Residence,Unknown,Unknown,Dubai Parks And Resorts,No
+659,Coventry Residence 3,Unknown,Unknown,Dubai Parks And Resorts,No
+660,Creek Bay,Unknown,Unknown,Unknown,No
+661,Creek Beach - Bayshore,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+662,Creek Beach - Breeze,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+663,Creek Beach - Canopy - Moor,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+664,Creek Beach - Grove,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+665,Creek Beach - Lotus,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+666,Creek Beach - Orchid,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+667,Creek Beach - Rosewater,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+668,Creek Beach - Savanna-Cedar-Mangrove,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+669,Creek Beach - Summer,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+670,Creek Beach - Sunset,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+671,Creek Beach - Surf,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+672,Creek Beach - Vida Residences,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+673,Creek Crescent,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+674,Creek Edge,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+675,Creek Gate,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+676,Creek Haven,Unknown,Unknown,Unknown,No
+677,Creek Horizon,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+678,Creek Palace,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+679,Creek Rise,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+680,Creek Views,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+681,Creek Waters,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+682,Creek Waters 2,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+683,Creekside 18,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+684,Cresswell Homes,Unknown,Unknown,Expo 2020 Site,No
+685,Cresswell Plaza,Unknown,Unknown,Unknown,No
+686,Cresswell Residences,Unknown,Unknown,Expo 2020 Site,No
+687,Cresswell Views,Unknown,Unknown,Unknown,No
+688,Cricket Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+689,Crystal Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+690,Crystal Tower,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+691,Cubix Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+692,Cybele By Wadan,Unknown,Unknown,Unknown,No
+693,D1,Al Jadaf Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+694,Dalmore Tower,Unknown,Unknown,Img World Adventures,No
+695,Damac Bay,Unknown,Unknown,Unknown,No
+696,Damac Bay 2,Unknown,Unknown,Unknown,No
+697,Damac Casa,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+698,Damac City,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+699,Damac City 2,Unknown,Unknown,Unknown,No
+700,Damac District,Unknown,Unknown,Motor City,No
+701,Damac Heights,Marina Towers,Marina Mall,Burj Al Arab,Yes
+702,Damac Hills (2) - Avencia,Unknown,Unknown,Unknown,No
+703,Damac Hills (2) - Elo,Unknown,Unknown,Unknown,No
+704,Damac Hills (2) - Elo 2 & Elo 3,Unknown,Unknown,Unknown,No
+705,Damac Hills (2) - Evergreens,Unknown,Unknown,Unknown,No
+706,Damac Hills (2) - Navitas (A & B),Unknown,Unknown,Unknown,No
+707,Damac Hills (2) - Viridis,Unknown,Unknown,Unknown,No
+708,Damac Hills - Artesia,Unknown,Unknown,Motor City,No
+709,Damac Hills - Carson,Unknown,Unknown,Motor City,No
+710,Damac Hills - Golf Gate,Unknown,Unknown,Motor City,No
+711,Damac Hills - Golf Gate 2,Unknown,Unknown,Motor City,No
+712,Damac Hills - Golf Greens 1,Unknown,Unknown,Motor City,No
+713,Damac Hills - Golf Greens 2,Unknown,Unknown,Motor City,No
+714,Damac Hills - Golf Horizon,Unknown,Unknown,Motor City,No
+715,Damac Hills - Golf Panorama,Unknown,Unknown,Motor City,No
+716,Damac Hills - Golf Promenade,Unknown,Unknown,Motor City,No
+717,Damac Hills - Golf Terrace,Unknown,Unknown,Motor City,No
+718,Damac Hills - Golf Veduta,Unknown,Unknown,Motor City,No
+719,Damac Hills - Golf Vista,Unknown,Unknown,Motor City,No
+720,Damac Hills - Golf Vita,Unknown,Unknown,Motor City,No
+721,Damac Hills - Jasmine,Unknown,Unknown,Motor City,No
+722,Damac Hills - Loreto,Unknown,Unknown,Motor City,No
+723,Damac Hills - Orchid,Unknown,Unknown,Motor City,No
+724,Damac Islands 2 - Antigua 1,Unknown,Unknown,Unknown,No
+725,Damac Islands 2 - Bahamas 1,Unknown,Unknown,Unknown,No
+726,Damac Islands 2 - Bahamas 2,Unknown,Unknown,Unknown,No
+727,Damac Islands 2 - Barbados 1,Unknown,Unknown,Unknown,No
+728,Damac Islands 2 - Barbados 2,Unknown,Unknown,Unknown,No
+729,Damac Islands 2 - Bermuda,Unknown,Unknown,Unknown,No
+730,Damac Islands 2 - Cuba,Unknown,Unknown,Unknown,No
+731,Damac Islands 2 - Maui,Unknown,Unknown,Unknown,No
+732,Damac Islands 2 - Tahiti 1,Unknown,Unknown,Unknown,No
+733,Damac Islands 2 - Tahiti 2,Unknown,Unknown,Unknown,No
+734,Damac Lagoons - Lagoon Views 1,Unknown,Unknown,Unknown,No
+735,Damac Lagoons - Lagoon Views 10,Unknown,Unknown,Unknown,No
+736,Damac Lagoons - Lagoon Views 11,Unknown,Unknown,Unknown,No
+737,Damac Lagoons - Lagoon Views 12,Unknown,Unknown,Unknown,No
+738,Damac Lagoons - Lagoon Views 13,Unknown,Unknown,Unknown,No
+739,Damac Lagoons - Lagoon Views 2,Unknown,Unknown,Unknown,No
+740,Damac Lagoons - Lagoon Views 3,Unknown,Unknown,Unknown,No
+741,Damac Lagoons - Lagoon Views 4,Unknown,Unknown,Unknown,No
+742,Damac Lagoons - Lagoon Views 5,Unknown,Unknown,Unknown,No
+743,Damac Lagoons - Lagoon Views 7,Unknown,Unknown,Unknown,No
+744,Damac Lagoons - Lagoon Views 8,Unknown,Unknown,Unknown,No
+745,Damac Lagoons - Lagoon Views 9,Unknown,Unknown,Unknown,No
+746,Damac Lagoons - Valencia,Unknown,Unknown,Unknown,No
+747,Damac Riverside - Ivy,Unknown,Unknown,Unknown,No
+748,Damac Riverside - Lush,Unknown,Unknown,Unknown,No
+749,Damac Riverside - Olive,Unknown,Unknown,Unknown,No
+750,Damac Riverside - Sage,Unknown,Unknown,Unknown,No
+751,Damac Riverside Views - Azure 2,Unknown,Unknown,Unknown,No
+752,Damac Riverside Views - Capri 1,Unknown,Unknown,Unknown,No
+753,Damac Riverside Views - Capri 2,Unknown,Unknown,Unknown,No
+754,Damac Riverside Views - Indigo 1,Unknown,Unknown,Unknown,No
+755,Damac Riverside Views - Indigo 2,Unknown,Unknown,Unknown,No
+756,Damac Riverside Views - Marine 1,Unknown,Unknown,Unknown,No
+757,Damac Riverside Views - Marine 2,Unknown,Unknown,Unknown,No
+758,Damac Riverside Views - Marine 3,Unknown,Unknown,Unknown,No
+759,Damac Riverside Views - Marine 4,Unknown,Unknown,Unknown,No
+760,Damac Riverside Views - Royal 1,Unknown,Unknown,Unknown,No
+761,Damac Riverside Views - Royal 2,Unknown,Unknown,Unknown,No
+762,Damac Riverside Views - Royal 3&4,Unknown,Unknown,Unknown,No
+763,Damac Towers By Paramount,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+764,Dana Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+765,Dar Al Aiham One,Unknown,Unknown,Unknown,No
+766,Dawn By Binghatti,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+767,Dd Boulevard Central,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+768,Dd Stand Point,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+769,Deansgate By Ade,Unknown,Unknown,Img World Adventures,No
+770,Derby Heights,Unknown,Unknown,Unknown,No
+771,Desert Sun Tower,Unknown,Unknown,Img World Adventures,No
+772,Design Quarter,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+773,Dezire Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+774,Dg1 Living,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+775,Dgm Vision,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+776,"Diamond View 1,2,3,4",Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+777,Diamond Views 1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+778,Diamond Views 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+779,Diamond Views 3,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+780,Diamond Views 3 - Villas A,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+781,Diamond Views 3 - Villas B,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+782,Diamond Views 4,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+783,Diamondz By Danube,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+784,Distrikt,Unknown,Unknown,Unknown,No
+785,Divine Al Barari,Unknown,Unknown,Img World Adventures,No
+786,Divine Elements,Unknown,Unknown,Expo 2020 Site,No
+787,Divine Living,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+788,Divine Residencia,Unknown,Unknown,Motor City,No
+789,Downtown Residences,Unknown,Unknown,Unknown,No
+790,Downtown Views,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+791,Downtown Views Ii,Financial Centre,Dubai Mall,Burj Khalifa,Yes
+792,Dragon View,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+793,Dreamlife Residences,Unknown,Unknown,Unknown,No
+794,Dreamz,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+795,Dt 1,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+796,Dubai Arch Tower,Marina Mall Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+797,Dubai Harbour Residences (Area 1),Unknown,Unknown,Unknown,No
+798,Dubai Harbour Residences (Area 3),Unknown,Unknown,Unknown,No
+799,Dubai Marina Mall,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+800,Dubai Star,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+801,Dubai Wharf,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+802,Dubai Wharf - Tower 2,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+803,Dune Residency Dubai,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+804,Dunes Village,Unknown,Unknown,Expo 2020 Site,No
+805,Durar1,Unknown,Unknown,Img World Adventures,No
+806,Dusk By Binghatti,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+807,Eagle Heights,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+808,Easy18,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+809,Eaton,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+810,Eaton Place,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+811,Eden Garden,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+812,Eden House The Canal,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+813,Eden House The Park,Unknown,Unknown,Unknown,No
+814,Edgewater Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+815,Edgewater Residences 2,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+816,Edgewater Residences 3,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+817,Edison House,Unknown,Unknown,Img World Adventures,No
+818,Edmonton Elm,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+819,Eira,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+820,Elan,Unknown,Unknown,Unknown,No
+821,Elano By Oro24,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+822,Elanora By Zoya,Unknown,Unknown,Dubai Parks And Resorts,No
+823,Elara,Unknown,Unknown,Unknown,No
+824,Elaris Axis,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+825,Elaris Rise,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+826,Elaris Sky,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+827,Elaya,Unknown,Unknown,Unknown,No
+828,Elbrus Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+829,Electra,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+830,Elegance By Chaimaa Holding,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+831,Elegance Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+832,Elemental 22,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+833,Elevate By Prescott,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+834,Eleve By Deyaar,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+835,Elevia Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+836,Elinor,Unknown,Unknown,Expo 2020 Site,No
+837,Elire,Unknown,Unknown,Unknown,No
+838,Elite 10 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+839,Elite 3 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+840,Elite 4 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+841,Elite 5 Sports Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+842,Elite 6 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+843,Elite 7 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+844,Elite 8 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+845,Elite 9 Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+846,Elite Business Bay Residence,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+847,Elite Downtown Residence,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+848,Elite Ii Sports Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+849,Elite Residence,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+850,Elite Sports Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+851,Elitz 2 By Danube,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+852,Elitz 3 By Danube,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+853,Elitz By Danube,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+854,Elle Residences,Unknown,Unknown,Unknown,No
+855,Ellington Beach House,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+856,Ellington House,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+857,Ellington House Ii,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+858,Ellington House Iii,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+859,Ellington House Iv,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+860,Ellington Sands I,Unknown,Unknown,Unknown,No
+861,Ellington Sands Ii,Unknown,Unknown,Unknown,No
+862,Ellison,Unknown,Unknown,Unknown,No
+863,Elm At Park Five,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+864,Elmora,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+865,Eltiera Heights,Unknown,Unknown,Unknown,No
+866,Eltiera Views,Unknown,Unknown,Unknown,No
+867,Elvira,Unknown,Unknown,Unknown,No
+868,Elysee Heights,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+869,Elysee Ii By Pantheon,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+870,Elysee Iii By Pantheon,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+871,Elz Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+872,Ember At Park Five,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+873,Emerald Palace Kempinski,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+874,Emerald Vision Tower,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+875,Emerge Residences,Unknown,Unknown,Unknown,No
+876,Emirates Garden 1 (Lavender - Gardenia - Rose),Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+877,Emirates Garden 2 (Maple- Magnola - Mulberry),Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+878,Emirates Garden I - Gardenia,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+879,Emirates Garden I - Rose 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+880,Emirates Garden Ii - Magnolia,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+881,Emirates Garden Ii - Maple,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+882,Emirates Living - Springs 1,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+883,Emirates Living - Springs 10,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+884,Emirates Living - Springs 11,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+885,Emirates Living - Springs 12,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+886,Emirates Living - Springs 14,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+887,Emirates Living - Springs 15,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+888,Emirates Living - Springs 2,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+889,Emirates Living - Springs 3,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+890,Emirates Living - Springs 4,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+891,Emirates Living - Springs 5,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+892,Emirates Living - Springs 6,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+893,Emirates Living - Springs 7,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+894,Emirates Living - Springs 8,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+895,Emirates Living - Springs 9,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+896,Empire Estates,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+897,Empire Gardens,Unknown,Unknown,Img World Adventures,No
+898,Empire Lakeviews,Unknown,Unknown,Img World Adventures,No
+899,Empire Livings,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+900,Empire Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+901,Enaya Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+902,Enchante By Grid,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+903,Enqlave By Aqasa,Unknown,Unknown,Unknown,No
+904,Enre Residence By Imtiaz,Unknown,Unknown,Expo 2020 Site,No
+905,Enso Amber,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+906,Enso Jade,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+907,Equiti Apartments,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+908,Equiti Arcade,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+909,Equiti Garden,Unknown,Unknown,Unknown,No
+910,Equiti Gates,Uae Exchange Metro Station,Unknown,Expo 2020 Site,Yes
+911,Equiti Home,Unknown,Unknown,Unknown,No
+912,Equiti Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+913,Equiti Tower,Unknown,Unknown,Unknown,No
+914,Erantis,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+915,Erin,Unknown,Unknown,Unknown,No
+916,Escan Marina Tower,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+917,Esme' Beach Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+918,Essenlife Residence,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+919,Estrella By Nexus,Unknown,Unknown,Img World Adventures,No
+920,Ethan,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+921,Euphoric Residences,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+922,Evelyn On The Park,Unknown,Unknown,Unknown,No
+923,Evergrin House,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+924,Evergrin House 2,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+925,Evergrin House 4,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+926,Evora Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+927,Executive Bay B,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+928,Exotica By Al Marina,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+929,Expo City Al Waha Residences 01,Unknown,Unknown,Unknown,No
+930,Expo City Al Waha Residences 02,Unknown,Unknown,Unknown,No
+931,Expo City Mangrove Residences,Unknown,Unknown,Unknown,No
+932,Expo City Sidr Residences,Unknown,Unknown,Unknown,No
+933,Expo City Sky Residences,Unknown,Unknown,Unknown,No
+934,Expo City Valley,Unknown,Unknown,Unknown,No
+935,Expo Valley Views,Unknown,Unknown,Unknown,No
+936,Exquisite Living Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+937,Eywa The Way Of Water,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+938,Fahad 2,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+939,Fair View Residency,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+940,Fairmont Palm Residence,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+941,Fairway Residences By Prescott,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+942,Fairway Villas 3,Unknown,Unknown,Unknown,No
+943,Fala By Kasco,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+944,Farhad Azizi Residence,Healthcare City Metro Station,Dubai Mall,Downtown Dubai,Yes
+945,Fashionz 1 By Danube,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+946,Fawad Azizi Residence,Al Jadaf Metro Station,Dubai Mall,Downtown Dubai,Yes
+947,Fern,Unknown,Unknown,Unknown,No
+948,Fh Residency,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+949,Fia,Unknown,Unknown,Unknown,No
+950,Fior 1,Unknown,Unknown,Unknown,No
+951,Fiori,Unknown,Unknown,Unknown,No
+952,Firoza,Unknown,Unknown,Unknown,No
+953,Five Luxe,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+954,Flamingo Lux Residence,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+955,Floarea  Grande,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+956,Floarea Breeze,Unknown,Unknown,Unknown,No
+957,Floarea Oasis,Unknown,Unknown,Img World Adventures,No
+958,Floarea Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+959,Floarea Skies,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+960,Floarea Vista,Unknown,Unknown,Unknown,No
+961,Flora Isle,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+962,Flora Shore By Calgary Properties,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+963,Flow Residences,Unknown,Unknown,Unknown,No
+964,Forest City Tower,Unknown,Unknown,Img World Adventures,No
+965,Forest City Tower 2,Unknown,Unknown,Img World Adventures,No
+966,Forte,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+967,Fortunato,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+968,Forum 2,Unknown,Unknown,Img World Adventures,No
+969,Forum Residences,Unknown,Unknown,Img World Adventures,No
+970,Franck Muller Vanguard,Marina Towers,Marina Mall,Burj Al Arab,Yes
+971,Franck Muller Yachting,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+972,Frankfurt Sports Tower I,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+973,Future Residence,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+974,Gardenia Livings,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+975,Gardens 2,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+976,Gate Eleven Residences,Unknown,Unknown,Unknown,No
+977,Gate Royale Residences,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+978,Gateway By Premier Choice,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+979,Gemini Splendor,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+980,Gemz By Danube,Unknown,Unknown,Unknown,No
+981,Genesis,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+982,Gfs Coventry Gardens Ii,Unknown,Unknown,Img World Adventures,No
+983,Ghaff Land Residence,Dubai Internet City,Unknown,Motor City,Yes
+984,Ghalia,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+985,Gharbi I Residences,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+986,Gharbi Ii Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+987,Giovanni Boutique,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+988,Glamz Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+989,Glitz Residence 1,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+990,Glitz Residence 2,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+991,Glitz Residence 3,Dubai Internet City,Unknown,Motor City,Yes
+992,Global Golf Residence 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+993,Global Green View Ii,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+994,Global Lake View,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+995,Glorious Central Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+996,Gold Crest Executive,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+997,Gold Crest Views2,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+998,Golden Mile,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+999,Golden Wood Views,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1000,Golden Wood Views -1,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1001,Golden Wood Views 5,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1002,Golden Woods Albab Views,Unknown,Unknown,Unknown,No
+1003,Golf Dale,Unknown,Unknown,Unknown,No
+1004,Golf Fields,Unknown,Unknown,Unknown,No
+1005,Golf Grand,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+1006,Golf Grove,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+1007,Golf Grove By Regent,Damac Properties,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1008,Golf Heights,Nakheel Metro Station,Marina Mall,Burj Al Arab,Yes
+1009,Golf Hills,Unknown,Unknown,Unknown,No
+1010,Golf Hills 2,Unknown,Unknown,Unknown,No
+1011,Golf Hillside,Unknown,Unknown,Unknown,No
+1012,Golf Lane,Unknown,Unknown,Unknown,No
+1013,Golf Meadow,Unknown,Unknown,Unknown,No
+1014,Golf Point,Unknown,Unknown,Al Makhtoum International Airport,No
+1015,Golf Residences By Fortimo,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+1016,Golf Residences By Prestige One,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1017,Golf Suites - Dubai Hills,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+1018,Golf Terrace Residences By Asak,Damac Properties,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1019,Golf Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1020,Golf Trails,Unknown,Unknown,Unknown,No
+1021,Golf Vale,Unknown,Unknown,Unknown,No
+1022,Golf Verge,Unknown,Unknown,Unknown,No
+1023,Golf View Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1024,Golf Views,Unknown,Unknown,Al Makhtoum International Airport,No
+1025,Golf Ville,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+1026,Golf Vista Heights,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1027,Grand Bleu Tower Interiors By Elie Saab,Unknown,Unknown,Unknown,No
+1028,Grand Glow,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1029,Grand Horizon 1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1030,Grand Polo - Equestra,Unknown,Unknown,Unknown,No
+1031,Grand Polo - Equiterra,Unknown,Unknown,Unknown,No
+1032,Grand Polo - Equiterra 2,Unknown,Unknown,Unknown,No
+1033,Grand Views,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1034,Grande,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1035,Grandeur Residences,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1036,"Green Community Motor City, Phase Ii - Casa Familia",Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+1037,Green Diamond 1,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1038,Green Park,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1039,Greencrest,Unknown,Unknown,Unknown,No
+1040,Greenfield 2 By Samana Developers,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1041,Greenfield By Samana Developers,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1042,Greenfield Living,Unknown,Unknown,Unknown,No
+1043,Greenridge,Unknown,Unknown,Unknown,No
+1044,Greenside Residence,Noor Bank Metro Station,Mall Of The Emirates,Img World Adventures,Yes
+1045,Greenspoint,Unknown,Unknown,Unknown,No
+1046,Greenspoint 2,Unknown,Unknown,Unknown,No
+1047,Greenview,Unknown,Unknown,Al Makhtoum International Airport,No
+1048,Greenview 2,Unknown,Unknown,Al Makhtoum International Airport,No
+1049,Greenview 3,Unknown,Unknown,Unknown,No
+1050,Greenville 2,Unknown,Unknown,Unknown,No
+1051,Greenway,Unknown,Unknown,Unknown,No
+1052,Greenway 2,Unknown,Unknown,Unknown,No
+1053,Greenz By Danube,Unknown,Unknown,Unknown,No
+1054,Grenland Residence By Arloid,Unknown,Unknown,Img World Adventures,No
+1055,Greygate Residences By Ade,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1056,Grove,Unknown,Unknown,Dubai Cycling Course,No
+1057,Grove Ridge,Unknown,Unknown,Unknown,No
+1058,Guzel Towers,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1059,H Three By Aurora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1060,Hadley Heights,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1061,Hadley Heights 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1062,Hado By Beyond,Unknown,Unknown,Unknown,No
+1063,Hameni,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1064,Hamilton House,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1065,Hamilton Residency,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1066,Hammock Park,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1067,Hamza Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1068,Hanover Square,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1069,Harbour Gate,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1070,Harbour Lights,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+1071,Harbour Views,Unknown,Unknown,Unknown,No
+1072,Harrington House,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1073,Hatimi Residences By Fakhruddin,Unknown,Unknown,Unknown,No
+1074,Havelock Heights,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1075,Havelock Residences,Unknown,Unknown,Unknown,No
+1076,Haven Bay Residences,Unknown,Unknown,Unknown,No
+1077,Haven By Aldar 1,Unknown,Unknown,Unknown,No
+1078,Haven By Aldar 2,Unknown,Unknown,Unknown,No
+1079,Haven By Aldar 3,Unknown,Unknown,Unknown,No
+1080,Haven Living,Unknown,Unknown,Unknown,No
+1081,Haven Villas,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1082,Haven Villas 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1083,Havencia,Unknown,Unknown,Unknown,No
+1084,Haya On The Park,Unknown,Unknown,Unknown,No
+1085,Hayat 1,Unknown,Unknown,Unknown,No
+1086,Hayat 2,Unknown,Unknown,Unknown,No
+1087,Hayat 3,Unknown,Unknown,Unknown,No
+1088,Hayat 4,Unknown,Unknown,Unknown,No
+1089,Hayat 5,Unknown,Unknown,Unknown,No
+1090,Hayat 6,Unknown,Unknown,Unknown,No
+1091,Hayat 7,Unknown,Unknown,Unknown,No
+1092,Hayat Boulevard,Unknown,Unknown,Dubai Cycling Course,No
+1093,Hds Sunstar 1,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1094,Helvetia Marine,Unknown,Unknown,Unknown,No
+1095,Helvetia Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1096,Helvetia Verde,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1097,Hera Tower,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1098,Hermina By Casagrand Gallantee Real Estate,Unknown,Unknown,Unknown,No
+1099,High Best Tower,Unknown,Unknown,Img World Adventures,No
+1100,Hiliana,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1101,Hillcrest,Unknown,Unknown,Unknown,No
+1102,Hillmont Residences By Ellington,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1103,Hills Park,Unknown,Unknown,Unknown,No
+1104,Hills View At Wasl Gate,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1105,Hillsedge,Unknown,Unknown,Unknown,No
+1106,Hillside Residences 1,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1107,Hillside Residences 2,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1108,Hillside Residences 3,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1109,Hilton Residences Dubai Jumeirah Lakes Towers,Marina Mall Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1110,Hockey Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1111,Holland Gardens,Unknown,Unknown,Unknown,No
+1112,Holm One,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1113,House Of Well,Unknown,Unknown,Unknown,No
+1114,Hub Canal 1 Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1115,Hub Canal 2 Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1116,Hyati Avenue,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1117,Hyati Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1118,Hyde Walk Residence By Imtiaz,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+1119,Hz Residences 4,Unknown,Unknown,Unknown,No
+1120,Iconic,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1121,Il Primo,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1122,Il Vento,Unknown,Unknown,Unknown,No
+1123,Iluka Residences,Unknown,Unknown,Unknown,No
+1124,Imperial,Unknown,Unknown,Img World Adventures,No
+1125,Imperial  Avenue,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1126,Imperial Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1127,Imtiaz Symphony Tower,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1128,Indigo Spectrum 2,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1129,Indigo Spectrum1,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1130,Indigo Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1131,Indigo Ville 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1132,Indigo Ville 3,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1133,International City Emarati,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1134,Interstellar Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1135,Iridian Park 2,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1136,Iris Amber,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+1137,Iris Park,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1138,Island Park I,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1139,Island Park Ii,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1140,Isolana Residences,Unknown,Unknown,Unknown,No
+1141,Ivy At Park Five,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1142,Izel By Zoya,Unknown,Unknown,Img World Adventures,No
+1143,J One,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1144,J-Haus Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1145,J188,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+1146,J5,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1147,J8,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1148,Jad 288,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1149,Jade Residence,Unknown,Unknown,Img World Adventures,No
+1150,Jade Tower,Unknown,Unknown,Img World Adventures,No
+1151,Jadeel -Madinat Jumeirah Living,Unknown,Unknown,Unknown,No
+1152,Jannat,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1153,Jardin Astral,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1154,Jasmine Lane,Damac Properties,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1155,Jewelz Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1156,Jomana,Unknown,Unknown,Unknown,No
+1157,Joya Blanca Residences,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1158,Joya Dorado Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1159,Joya Verde Residences Dubai,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1160,Jumeirah Gate,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+1161,Jumeirah Heights Clusters,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1162,Jumeirah Living Business Bay,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1163,Jumeirah Living Marina Gate,Marina Towers,Marina Mall,Burj Al Arab,Yes
+1164,Jumeirah Luxury,Unknown,Unknown,Unknown,No
+1165,Jumeirah Residences Emirates Towers,Unknown,Unknown,Unknown,No
+1166,K1,Unknown,Unknown,Img World Adventures,No
+1167,Kaia,Unknown,Unknown,Unknown,No
+1168,Kanyon By Beyond,Unknown,Unknown,Unknown,No
+1169,Kappa Acca 3,Unknown,Unknown,Expo 2020 Site,No
+1170,Karl Lagerfeld Villas By Taraf,Unknown,Unknown,Unknown,No
+1171,Karma,Unknown,Unknown,Img World Adventures,No
+1172,Kaya,Unknown,Unknown,Unknown,No
+1173,Kempinski Residences The Creek,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1174,Kensington Gardens,Unknown,Unknown,Img World Adventures,No
+1175,Kensington Waters,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1176,Keturah Reserve,Unknown,Unknown,Unknown,No
+1177,Keturah Resort,Unknown,Unknown,Unknown,No
+1178,Khk 31,Unknown,Unknown,Unknown,No
+1179,Kingdom Gate,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1180,Knight Bridge Court & Kensngton Manor,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1181,Knightsbridge Park,Unknown,Unknown,Unknown,No
+1182,Knightsbridge Park 2,Unknown,Unknown,Unknown,No
+1183,Kore By Imtiaz,Unknown,Unknown,Img World Adventures,No
+1184,Koro One,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1185,Kyomi Residence,Unknown,Unknown,Unknown,No
+1186,Kyoto By Oro24,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1187,La Boutique,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+1188,La Cle By Maaia Developers,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1189,La Fontana Di Trevi,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1190,La Residenza,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1191,La Rive,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1192,La Riviera Azure,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1193,La Rosa,Unknown,Unknown,Img World Adventures,No
+1194,La Rosa 3,Unknown,Unknown,Unknown,No
+1195,La Rosa 4,Unknown,Unknown,Unknown,No
+1196,La Rosa 5,Unknown,Unknown,Img World Adventures,No
+1197,La Rosa 6,Unknown,Unknown,Img World Adventures,No
+1198,La Rosa Phase 2,Unknown,Unknown,Img World Adventures,No
+1199,La Tilia At Villanova Phase 1,Unknown,Unknown,Unknown,No
+1200,La Tilia At Villanova Phase 2,Unknown,Unknown,Unknown,No
+1201,La Vie,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1202,La Violeta 1,Unknown,Unknown,Img World Adventures,No
+1203,La Violeta 2,Unknown,Unknown,Img World Adventures,No
+1204,La Visita 01,Unknown,Unknown,Img World Adventures,No
+1205,La Visita 02,Unknown,Unknown,Img World Adventures,No
+1206,La Vista 03,Unknown,Unknown,Img World Adventures,No
+1207,La Vue Parc,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+1208,La-Riviera Apartments,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1209,Lacina,Unknown,Unknown,Unknown,No
+1210,Lady Ratan Manor,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1211,Lago Vista,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1212,Lagoon Views At District One,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1213,Laguna Residence,Unknown,Unknown,Img World Adventures,No
+1214,Laguna Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1215,Lake City Tower,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1216,Lake Shore Tower,Damac Properties,Marina Mall,Burj Al Arab,Yes
+1217,Lake Terrace,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1218,Lake View,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1219,Lakeside,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1220,Lakeside Residence,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1221,Lamaa,Unknown,Unknown,Unknown,No
+1222,Lana On The Park,Unknown,Unknown,Unknown,No
+1223,Las Casas,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1224,Lateral One,Unknown,Unknown,Unknown,No
+1225,Laurel,Unknown,Unknown,Unknown,No
+1226,Lawncrest By Zimaya,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1227,Lawnz Residence By Danube,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1228,Laya Courtyard,Dubai Internet City,Unknown,Motor City,Yes
+1229,Laya Heights,Sharaf Dg Metro Station,Unknown,Motor City,Yes
+1230,Laya Mansion,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1231,Laya Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1232,Lazord By Lapis,Unknown,Unknown,Img World Adventures,No
+1233,Le Blanc Residence By Imtiaz,Unknown,Unknown,Img World Adventures,No
+1234,Le Grand Chateau,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1235,Le Parc Homes,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1236,Le Parc Homes Ii,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1237,Le Presidium,Unknown,Unknown,Img World Adventures,No
+1238,Legacy By Sunrise,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1239,Legado By Prescott,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1240,Levanto By Oro24,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1241,Leven Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1242,Lexington,Unknown,Unknown,Unknown,No
+1243,Lia,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1244,Lilian Residences,Unknown,Unknown,Expo 2020 Site,No
+1245,Lilium Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1246,Lime Gardens,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1247,Lime Light Twin Towers,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1248,Lincoln Park,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1249,Lincoln Park ( North Side),Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1250,Lincoln Park (Sheffield),Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1251,Lincoln Star Residence,Unknown,Unknown,Expo 2020 Site,No
+1252,Lincoln Star Residence Ii,Unknown,Unknown,Expo 2020 Site,No
+1253,Linden Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1254,Linea By Holm,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1255,Liora,Unknown,Unknown,Unknown,No
+1256,Listone Residence,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1257,Liv Lux,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1258,Liv Marina,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1259,Liv Maritime,Unknown,Unknown,Unknown,No
+1260,Liv Oceanside,Unknown,Unknown,Unknown,No
+1261,Liv Residence,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1262,Liva,Unknown,Unknown,Dubai Cycling Course,No
+1263,Livel Residenza,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1264,Livia Residence,Unknown,Unknown,Unknown,No
+1265,Living Garden Ii,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1266,Living Legends Phase 4,Unknown,Unknown,Unknown,No
+1267,Living Legends Phase 5,Unknown,Unknown,Global Village,No
+1268,Living Legends Phase 6,Unknown,Unknown,Img World Adventures,No
+1269,Living Legends Phase 7,Unknown,Unknown,Unknown,No
+1270,Loci Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1271,Lolena,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1272,Longford Residences By Devan Real Estate Development,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1273,Lotus Park,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1274,Lridian Park 1,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1275,Lua Residences,Unknown,Unknown,Unknown,No
+1276,Luce,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+1277,Lucky Oasis Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1278,Lucky Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1279,Lucky Royale Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1280,Luma Park Views,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1281,Luma21,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1282,Luma22,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1283,Lume Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1284,Lumiere Heights,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+1285,Lumina Vista Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1286,Luminar Tower 1,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1287,Luminar Tower 2,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1288,Luminar Tower 3,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1289,Lunaya,Unknown,Unknown,Unknown,No
+1290,Lusin Residences By Ermax Development,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1291,Luxur Tower By Imtiaz,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1292,Luxury Canal Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1293,Luxury Family Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1294,Luxury Family Residence Ii,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1295,Luxury Family Residence Iii,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1296,Luzora Residences,Unknown,Unknown,Unknown,No
+1297,Lynx,Unknown,Unknown,Img World Adventures,No
+1298,Lyvia By Palace,Unknown,Unknown,Unknown,No
+1299,Mackerel Tower,Unknown,Unknown,Unknown,No
+1300,Mada Residences Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1301,Madina Tower,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+1302,Madinat Jumeirah Living,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1303,Madinat Jumeriah Living - Phase 2,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1304,Madison Residence,Unknown,Unknown,Img World Adventures,No
+1305,Madison Residency,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1306,Mag 22,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+1307,Mag 318,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1308,Mag 330,Unknown,Unknown,Img World Adventures,No
+1309,Mag 5 Boulevard,Unknown,Unknown,Expo 2020 Site,No
+1310,Mag 777,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1311,Mag Eye Phase 1,Noor Bank Metro Station,Dubai Mall,Downtown Dubai,Yes
+1312,Mag218,Marina Towers,Marina Mall,Burj Al Arab,Yes
+1313,Maha Townhouses,Unknown,Unknown,Unknown,No
+1314,Maimoon Gardens,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1315,Maison Elysee I,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1316,Maison Elysee Ii,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1317,Maison Elysee Iii By Pantheon,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1318,Majestine,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1319,Majestique Residence 1,Unknown,Unknown,Expo 2020 Site,No
+1320,Majestique Residence 2,Unknown,Unknown,Expo 2020 Site,No
+1321,Mak I'Sola Bella,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1322,Mallside Residence,Unknown,Unknown,Unknown,No
+1323,Manam Pearl,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1324,Manam Prime,Unknown,Unknown,Unknown,No
+1325,Manhattan,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1326,Manhattan 1 By Sd,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1327,Manhattan 2 By Sd,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1328,Maple,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1329,Maple 2,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1330,Maple Iii,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+1331,Mar Casa,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+1332,Maravea Residences,Unknown,Unknown,Unknown,No
+1333,Marea,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1334,Maria Tower,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1335,Marina 101,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1336,Marina Arcade,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1337,Marina Cove,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+1338,Marina Living,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1339,Marina Pinnacle,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1340,Marina Place 1,Unknown,Unknown,Unknown,No
+1341,Marina Place 2,Unknown,Unknown,Unknown,No
+1342,Marina Quays,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1343,Marina Residence,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1344,Marina Shores,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1345,Marina Star,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+1346,Marina Views,Unknown,Unknown,Unknown,No
+1347,Marina Vista,Unknown,Unknown,Unknown,No
+1348,Marina Wharf I,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+1349,Marina Wharf Ii,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+1350,Marinascape,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1351,Marquis Elegance,Unknown,Unknown,Unknown,No
+1352,Marquis Galleria,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1353,Marquis Horizon,Unknown,Unknown,Unknown,No
+1354,Marquis Insignia,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1355,Marquis One,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1356,Marquis Signature,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1357,Marquis Vista,Unknown,Unknown,Unknown,No
+1358,Marquise Square Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1359,Mars Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1360,Marwa Heights,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1361,Marwa Homes,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1362,Marwa Homes 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1363,Marwa Homes Iii,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1364,Marwa Homes Iv,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1365,Marwa Views,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1366,Mas Barsha Residency,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+1367,Mas Tower,Unknown,Unknown,Img World Adventures,No
+1368,Masaar Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1369,Mass Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1370,May Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1371,Maya Luxury Collection,Unknown,Unknown,Unknown,No
+1372,Maya Residences 5,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1373,Maya Townhouses,Unknown,Unknown,Unknown,No
+1374,Mayas Geneva,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1375,Maybach Six,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1376,Maybach Ultimate Luxury,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1377,Mayfair Gardens By Majid,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+1378,Mayfair Nexus By Seven Mayfair,Unknown,Unknown,Hamdan Sports Complex,No
+1379,Mayfair Residency,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1380,Mayfair Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1381,Mayflower Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1382,Mbl Residence,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1383,Mbl Royal,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1384,Mbl Signature,Damac Properties,Marina Mall,Burj Al Arab,Yes
+1385,Me Do Re,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1386,Me Do Re 2,Marina Mall Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1387,Merano Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1388,Mercedes-Benz Places | Binghatti,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1389,Mercer House,Unknown,Unknown,Unknown,No
+1390,Meriden Beach By Green Horizon,Unknown,Unknown,Unknown,No
+1391,Mi Casa By London Gate Real Estate Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1392,Miami By Sd,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1393,Midtown - Afnan,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1394,Midtown - Dania,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1395,Midtown - Mesk,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1396,Midtown - Noor,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1397,Milestone Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1398,Millennium Binghatti Residences Business Bay,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1399,Milos By Karma,Unknown,Unknown,Img World Adventures,No
+1400,Minati Homes 1,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1401,Miorah By Zoya,Unknown,Unknown,Unknown,No
+1402,Mira Villas Designed By Bentley Home,Unknown,Unknown,Unknown,No
+1403,Mirabella,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1404,Mirabella 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1405,Mirabella 4,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1406,Mirabella 5,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1407,Mirabella 6,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1408,Mirabella 8,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1409,Miraclz Tower,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1410,Mirdad,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1411,Mirdif Hills - Asayel Avenue,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1412,Mirdif Hills- Al Multaqa Avenue,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1413,Mirdif Hills- Janayen Avenue,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1414,Mirdif Hills- Nasayem Avenue,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1415,Mirdif Tulip,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1416,Modelux Tower 1,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1417,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 1",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1418,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 11",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1419,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 13",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1420,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 14",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1421,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 15",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1422,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 16",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1423,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 18",Unknown,Unknown,Unknown,No
+1424,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 19",Unknown,Unknown,Unknown,No
+1425,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 2",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1426,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 22",Unknown,Unknown,Unknown,No
+1427,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 23",Unknown,Unknown,Unknown,No
+1428,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 25",Unknown,Unknown,Unknown,No
+1429,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 26",Unknown,Unknown,Unknown,No
+1430,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 28",Unknown,Unknown,Unknown,No
+1431,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 3",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1432,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 4",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1433,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 5",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1434,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 6",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1435,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences 7",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1436,"Mohammed Bin Rashid Al Maktoum City , District One Phase Iii  , Residences12",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1437,"Mohammed Bin Rashid Al Maktoum City, District 11- Opal Gardens",Unknown,Unknown,Unknown,No
+1438,"Mohammed Bin Rashid Al Maktoum City- District One, Phase 1",Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1439,Mohammed Bin Rashid Al Maktoum City-District One Phase Ii Villas,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1440,Mon Reve,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1441,Montage,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+1442,Montiva,Unknown,Unknown,Unknown,No
+1443,Montrose,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1444,Moonsa Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1445,Moonsa Residences 2,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1446,Mosela,Dubai Internet City,Marina Mall,Burj Al Arab,Yes
+1447,Mr. C Residences Jumeirah,Unknown,Unknown,Unknown,No
+1448,Mr.C Residences Downtown,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1449,Mudon Al Ranim 1,Unknown,Unknown,Unknown,No
+1450,Mudon Al Ranim 2,Unknown,Unknown,Unknown,No
+1451,Mudon Al Ranim 3,Unknown,Unknown,Unknown,No
+1452,Mudon Al Ranim 4,Unknown,Unknown,Unknown,No
+1453,Mudon Al Ranim 5,Unknown,Unknown,Unknown,No
+1454,Mudon Al Ranim 6,Unknown,Unknown,Unknown,No
+1455,Mudon Al Ranim 7,Unknown,Unknown,Unknown,No
+1456,Mudon Al Ranim 8,Unknown,Unknown,Unknown,No
+1457,Mudon Phase 3 _  Neighbourhood I- Arabella,Unknown,Unknown,Dubai Cycling Course,No
+1458,Mudon Views,Unknown,Unknown,Motor City,No
+1459,Mulberry At Park Heights,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1460,Mulberry Mansions,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1461,Mulberry Park,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1462,Muraba Residences Palm Jumeriah,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+1463,Muraba Veil,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+1464,Murano Residence 1,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1465,Myka Residence,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1466,Myra Onyx,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1467,Myrtle,Unknown,Unknown,Unknown,No
+1468,Nad Al Sheba Gardens Phase 10,Unknown,Unknown,Unknown,No
+1469,Nad Al Sheba Gardens Phase 11,Unknown,Unknown,Unknown,No
+1470,Nad Al Sheba Gardens Phase 2,Unknown,Unknown,Unknown,No
+1471,Nad Al Sheba Gardens Phase 3,Unknown,Unknown,Unknown,No
+1472,Nad Al Sheba Gardens Phase 4,Unknown,Unknown,Unknown,No
+1473,Nad Al Sheba Gardens Phase 5,Unknown,Unknown,Unknown,No
+1474,Nad Al Sheba Gardens Phase 6,Unknown,Unknown,Unknown,No
+1475,Nad Al Sheba Gardens Phase 7,Unknown,Unknown,Unknown,No
+1476,Nad Al Sheba Gardens Phase 8 & 9,Unknown,Unknown,Unknown,No
+1477,Nadine Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1478,Nadine Residences 2,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1479,Nanma Lotus,Unknown,Unknown,Unknown,No
+1480,Nas3,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1481,Naseem Townhouses,Unknown,Unknown,Unknown,No
+1482,Natuzzi Harmony Residences By Peace Homes,Unknown,Unknown,Unknown,No
+1483,Nautica One,Unknown,Unknown,Unknown,No
+1484,Nautica Two,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+1485,Nautis Residences,Unknown,Unknown,Unknown,No
+1486,Naya At District One,Unknown,Unknown,Unknown,No
+1487,Nb Residences,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1488,Neem At Park Five,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1489,Nest,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1490,Neva Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1491,New Dubai Gate1,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+1492,New Dubai Gate2,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1493,Nexara Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1494,Nicholas Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1495,Niloofar,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+1496,Nirvana Residences - I,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1497,No 9,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1498,"No. 4A, No.4B, No.5 Citywalk Residential",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1499,No. 6A And No.6B Citywalk Residential,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1500,"No.1, No.2A, No.2B, No.3A And 3B Citywalk Residential",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1501,No.15 & No.16 Citywalk Residential,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1502,"No.17, No.18A,No.18B And No.19 Citywalk Residential",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1503,"No.20, No.21A, No.21B And No.22 Citywalk Residential",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1504,No.9 & No.10 Citywalk Residential,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1505,Nobles,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1506,Noor Townhouses,Unknown,Unknown,Unknown,No
+1507,Noora Residence 1,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1508,Noore,Unknown,Unknown,Img World Adventures,No
+1509,Norah Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1510,Nourelle,Unknown,Unknown,Unknown,No
+1511,Nova Tower,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1512,Numa Reserve,Unknown,Unknown,Unknown,No
+1513,Nuvana By Wadan,Unknown,Unknown,Unknown,No
+1514,Nuve By Zoya,Unknown,Unknown,Img World Adventures,No
+1515,O 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1516,O10,Healthcare City Metro Station,Dubai Mall,Downtown Dubai,Yes
+1517,Oakley Square Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1518,Oakmont,Unknown,Unknown,Unknown,No
+1519,Oakwood Residency,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1520,Oakyard Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1521,Oasis High Park,Unknown,Unknown,Img World Adventures,No
+1522,Oasis Loft,Unknown,Unknown,Img World Adventures,No
+1523,Oasis Residences,Unknown,Unknown,Expo 2020 Site,No
+1524,Oasis Star,Unknown,Unknown,Img World Adventures,No
+1525,Oasis Tower 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1526,Oasis Tower One,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1527,Oasiz 1 By Danube,Unknown,Unknown,Img World Adventures,No
+1528,Oasiz 2 By Danube,Unknown,Unknown,Img World Adventures,No
+1529,Ocean Bay By Samana Developers,Unknown,Unknown,Unknown,No
+1530,Ocean Cove,Unknown,Unknown,Unknown,No
+1531,Ocean Crest By Sd,Unknown,Unknown,Unknown,No
+1532,Ocean Heights,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1533,Ocean House,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+1534,Ocean Pearl 2 By Sd,Unknown,Unknown,Unknown,No
+1535,Ocean Pearl By Sd,Unknown,Unknown,Unknown,No
+1536,Ocean Point,Unknown,Unknown,Unknown,No
+1537,Ocean Star,Unknown,Unknown,Unknown,No
+1538,Ocean Tower,Unknown,Unknown,Unknown,No
+1539,Oceanz 1 By Danube,Unknown,Unknown,Unknown,No
+1540,Oceanz 2 By Danube,Unknown,Unknown,Unknown,No
+1541,Oceanz 3 By Danube,Unknown,Unknown,Unknown,No
+1542,Oceara Parkview Residences,Unknown,Unknown,Unknown,No
+1543,Octa Isle Interiors By Missoni,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1544,Odessa,Unknown,Unknown,Unknown,No
+1545,Oia Residence,Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+1546,Olaia Residences,Unknown,Unknown,Unknown,No
+1547,Olbia,Unknown,Unknown,Unknown,No
+1548,Olivia Gardens Residence,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1549,Olivia Residences,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1550,Olivo Park Residences By Evera,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1551,Olivz Residence,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1552,Olympic Park 1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1553,Olympic Park 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1554,Olympic Park 3,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1555,Olympic Park 4,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1556,Omya Residences,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1557,Onda By Kasco,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1558,One Beverly,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1559,One By Binghatti,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1560,One By Nine,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+1561,One By Preston,Unknown,Unknown,Expo 2020 Site,No
+1562,One Park Central By Iman,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1563,One Park Square By Iman,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1564,One Residence,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1565,One River Point,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1566,One Sky Park By Iman,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1567,One Za'Abeel,Unknown,Unknown,Unknown,No
+1568,One.B Tower,Unknown,Unknown,Unknown,No
+1569,Ontario Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1570,Opalz By Danube,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1571,Opera Grand,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+1572,Opulent Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1573,Ora,Unknown,Unknown,Unknown,No
+1574,Orchid Residence 1,Unknown,Unknown,Unknown,No
+1575,Oria,Unknown,Unknown,Unknown,No
+1576,Orion Building,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1577,Orise,Unknown,Unknown,Unknown,No
+1578,Orra Marina,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+1579,Orra The Embankment,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1580,Orvessa Residences By Michel Adam,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1581,Oxbridge Gardens,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1582,Oxford 212,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1583,Oxford Boulevard,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1584,Oxford Cove,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1585,Oxford Gardens,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1586,Oxford Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1587,Oxford Residence 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1588,Oxford Terraces,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1589,Oxford Terraces 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1590,Ozone 1 Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1591,Palace Beach Residence,Unknown,Unknown,Unknown,No
+1592,Palace Estates,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1593,Palace Residences - Dubai Creek Harbour,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1594,Palace Residences - North,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1595,Palace Residences Creek Blue,Unknown,Unknown,Unknown,No
+1596,Palace Residences Dubai Hills Estate,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1597,Palace Residences Hillside A,Unknown,Unknown,Unknown,No
+1598,Palace Residences Hillside B,Unknown,Unknown,Unknown,No
+1599,Palace Tower,Unknown,Unknown,Img World Adventures,No
+1600,Palatium Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1601,Palazzo Versace,Al Jadaf Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1602,Palladium,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1603,Palm Beach Towers - 2,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1604,Palm Beach Towers -1,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1605,Palm Beach Towers -3,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1606,Palm Central Private Residences - Frond M,Unknown,Unknown,Unknown,No
+1607,Palm Central Private Residences - Frond N,Unknown,Unknown,Unknown,No
+1608,Palm Views - East,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1609,Palm Views - West,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1610,Palmarosa,Unknown,Unknown,Motor City,No
+1611,Panorama,Nakheel Metro Station,Marina Mall,Burj Al Arab,Yes
+1612,Pantheon Elysee,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1613,Paradise Hills,Unknown,Unknown,Sports City Swimming Academy,No
+1614,Paradise View 1,Unknown,Unknown,Img World Adventures,No
+1615,Paramount Tower Hotel & Residences,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+1616,Park Boulevard By Meteora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1617,Park Central,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1618,Park Corner,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1619,Park Field,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1620,Park Gate Residences,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+1621,Park Heights I,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1622,Park Heights Ii,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1623,Park Horizon,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1624,Park Islands,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1625,Park Lane,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1626,Park Lane 2 By Heilbronn,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1627,Park Lane By Heilbronn,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1628,Park One,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1629,Park Point,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1630,Park Residency,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1631,Park Ridge,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+1632,Park View Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1633,Park Views Residences A,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+1634,Park Views Residences B,Al Jafiliya Metro Station,Dubai Mall,Burj Khalifa,Yes
+1635,Park Villa'S,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1636,Park Villa'S 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1637,Park Villa'S 3,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1638,Park Ville 07,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1639,Park Vista,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1640,Parkgreen Residences By Alishaan,Unknown,Unknown,Img World Adventures,No
+1641,Parkland,Unknown,Unknown,Unknown,No
+1642,Parkside,Unknown,Unknown,Al Makhtoum International Airport,No
+1643,Parkside 2,Unknown,Unknown,Al Makhtoum International Airport,No
+1644,Parkside 3,Unknown,Unknown,Al Makhtoum International Airport,No
+1645,Parkside Boulevard,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1646,Parkside Hills,Unknown,Unknown,Unknown,No
+1647,Parkside Views,Unknown,Unknown,Unknown,No
+1648,Parkway By Prestige One,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1649,Parkwood,Unknown,Unknown,Unknown,No
+1650,Parkwood Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1651,Passo By Beyond,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1652,Peace Avenue By Peace Homes,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1653,Peace Lagoons By Peace Homes,Unknown,Unknown,Img World Adventures,No
+1654,Peace Lagoons Ii By Peace Homes,Unknown,Unknown,Img World Adventures,No
+1655,Pearl House I By Imtiaz,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1656,Pearl House Ii By Imtiaz,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1657,Pearl House Iii By Imtiaz,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1658,Pearl House Iv By Imtiaz,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1659,Pearls By Vision,Unknown,Unknown,Unknown,No
+1660,Pearlz By Danube,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1661,Pelagos By Igo,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1662,Peninsula Five,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1663,Peninsula Four,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1664,Peninsula One,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1665,Peninsula Three,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1666,Peninsula Two,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1667,Petalz By Danube,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1668,Pg Maison,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1669,Pg One At Al Furjan,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1670,Pg Upperhouse,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1671,Phoenix Tower,Unknown,Unknown,Img World Adventures,No
+1672,Pier 8,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1673,Pier Point 1,Unknown,Unknown,Unknown,No
+1674,Pier Point 2,Unknown,Unknown,Unknown,No
+1675,Plagette 32,Unknown,Unknown,Unknown,No
+1676,Platinum 1,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1677,Platinum By Vision,Unknown,Unknown,Img World Adventures,No
+1678,Platinum Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1679,Platinum Residence 1,Unknown,Unknown,Img World Adventures,No
+1680,Platinum Residence 2,Unknown,Unknown,Img World Adventures,No
+1681,Plaza Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1682,Plazzo Heights,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1683,Plazzo Residence,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1684,Port De La Mer - La Cote,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1685,Port De La Mer - La Sirene,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1686,Port De La Mer - La Sirene 2,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1687,Port De La Mer - La Voile,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1688,Port De La Mer - Le Pont,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1689,Port De La Mer - Le Soleil,Unknown,Unknown,Unknown,No
+1690,Porto View,Unknown,Unknown,Unknown,No
+1691,Portside By Samana Developers,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1692,Portside Square,Unknown,Unknown,Unknown,No
+1693,Prestige Gardens By Prestige One,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+1694,Prestige One Residences,Unknown,Unknown,Unknown,No
+1695,Prime Gardens,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1696,Prime Residency 3,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1697,Prime Residency1,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1698,Prime Residency2,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1699,Prime Views,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1700,Primero Residences By Main Realty,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1701,Princess Tower,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1702,Pristine By Zoya,Unknown,Unknown,Unknown,No
+1703,Prive By Damac,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1704,Prive Residence,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+1705,Profile Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1706,Project Maybach,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1707,Provenza Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1708,Pulse Smart Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1709,Purvanchal Triana Residences,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1710,Q Gardens Aliya,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1711,Q Gardens Boutique Residences,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1712,Q Gardens Lofts,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1713,Q Gardens Lofts 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1714,"Qasr Sabah I , Ii ,Iii",Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1715,Qline (Qpoint Phase Ii) R010,Unknown,Unknown,Img World Adventures,No
+1716,Qpoint Liwan - Plot R002,Unknown,Unknown,Img World Adventures,No
+1717,Qpoint Liwan - Plot R003,Unknown,Unknown,Img World Adventures,No
+1718,Qpoint Liwan- R093,Unknown,Unknown,Img World Adventures,No
+1719,Qpoint Liwan-Plot R004,Unknown,Unknown,Img World Adventures,No
+1720,Qpoint Liwan-Plot R005,Unknown,Unknown,Img World Adventures,No
+1721,Qpoint Liwan-Plot R008 A&B,Unknown,Unknown,Img World Adventures,No
+1722,Qpoint Liwan-Plot R009,Unknown,Unknown,Img World Adventures,No
+1723,Qpoint Liwan-Plot R015,Unknown,Unknown,Img World Adventures,No
+1724,Qpoint Liwan-Plot R016,Unknown,Unknown,Img World Adventures,No
+1725,Qpoint Liwan-Plot R017,Unknown,Unknown,Img World Adventures,No
+1726,Qpoint Liwan-Plot R020,Unknown,Unknown,Img World Adventures,No
+1727,Qpoint Liwan-Plot R022,Unknown,Unknown,Img World Adventures,No
+1728,Qpoint Liwan-Plot R046,Unknown,Unknown,Img World Adventures,No
+1729,Qpoint Liwan-Plot R047,Unknown,Unknown,Img World Adventures,No
+1730,Qpoint Liwan-Plot R048,Unknown,Unknown,Img World Adventures,No
+1731,Qpoint Liwan-Plot R051,Unknown,Unknown,Img World Adventures,No
+1732,Qpoint Liwan-Plot R052,Unknown,Unknown,Img World Adventures,No
+1733,Qpoint Liwan-Plot R053,Unknown,Unknown,Img World Adventures,No
+1734,Qpoint Liwan-Plot R055,Unknown,Unknown,Img World Adventures,No
+1735,Qpoint Liwan-Plot R062,Unknown,Unknown,Img World Adventures,No
+1736,Qpoint Liwan-Plot R068,Unknown,Unknown,Img World Adventures,No
+1737,Qpoint Liwan-Plot R069,Unknown,Unknown,Img World Adventures,No
+1738,Qpoint Liwan-Plot R070,Unknown,Unknown,Img World Adventures,No
+1739,Qpoint Liwan-Plot R071,Unknown,Unknown,Img World Adventures,No
+1740,Qpoint Liwan-Plot R072,Unknown,Unknown,Img World Adventures,No
+1741,Qpoint Liwan-Plot R092,Unknown,Unknown,Img World Adventures,No
+1742,Qpoint Liwan-Plot R094,Unknown,Unknown,Img World Adventures,No
+1743,Qpoint Liwan-Plot R095,Unknown,Unknown,Img World Adventures,No
+1744,Qpoint Liwan-Plot R096,Unknown,Unknown,Img World Adventures,No
+1745,Qpoint Liwan-Plot R097,Unknown,Unknown,Img World Adventures,No
+1746,Qpoint Liwan-Plot R098,Unknown,Unknown,Img World Adventures,No
+1747,Qpoint Liwan-Plot R099,Unknown,Unknown,Img World Adventures,No
+1748,Qpoint Liwan-Plotr001,Unknown,Unknown,Img World Adventures,No
+1749,Qpoint Liwan-R019,Unknown,Unknown,Img World Adventures,No
+1750,Queen'S Garden,Unknown,Unknown,Unknown,No
+1751,R Home Mh,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1752,Ra1N Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1753,Rabdan Avenue,Unknown,Unknown,Unknown,No
+1754,Rabdan Gardens,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+1755,Rabdan Gates,Unknown,Unknown,Img World Adventures,No
+1756,Rabdan Square,Unknown,Unknown,Unknown,No
+1757,Raffi By Azizi,Unknown,Unknown,Unknown,No
+1758,Rasha 2,Airport Free Zone,City Centre Mirdif,Dubai International Airport,Yes
+1759,Raw District 2 By Imtiaz,Unknown,Unknown,Unknown,No
+1760,Raw District 2 Tower C By Imtiaz,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1761,Raw District By Imtiaz Cr,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1762,Raw District By Imtiaz R,Unknown,Unknown,Unknown,No
+1763,Rawda Apartments,Unknown,Unknown,Dubai Cycling Course,No
+1764,Red Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1765,Red Square,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1766,Reef 1000,Unknown,Unknown,Img World Adventures,No
+1767,Reef 995,Unknown,Unknown,Img World Adventures,No
+1768,Reef 996,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1769,Reef 998,Unknown,Unknown,Unknown,No
+1770,Reef Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1771,Reem - Mira Oasis Community,Unknown,Unknown,Dubai Cycling Course,No
+1772,Reem - Mira Oasis Community Phase 2,Unknown,Unknown,Dubai Cycling Course,No
+1773,Reem - Mira Oasis Community Phase 3,Unknown,Unknown,Dubai Cycling Course,No
+1774,Reem By Vision,Unknown,Unknown,Img World Adventures,No
+1775,Reem Townhouses,Unknown,Unknown,Unknown,No
+1776,Reem-Mira Community Ph 1,Unknown,Unknown,Dubai Cycling Course,No
+1777,Reem-Mira Community Ph 2,Unknown,Unknown,Dubai Cycling Course,No
+1778,Reem-Mira Community Ph 3,Unknown,Unknown,Dubai Cycling Course,No
+1779,Reem-Mira Community Ph 4,Unknown,Unknown,Dubai Cycling Course,No
+1780,Reem-Mira Community Ph5,Unknown,Unknown,Dubai Cycling Course,No
+1781,Regalia,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1782,Regent Court,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1783,Regina,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1784,Remraam,Unknown,Unknown,Motor City,No
+1785,Remraam - Al Ramth,Unknown,Unknown,Motor City,No
+1786,Rena,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1787,Reportage Hills,Unknown,Unknown,Unknown,No
+1788,Reportage Village 1,Unknown,Unknown,Hamdan Sports Complex,No
+1789,Repose Residence,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1790,"Residences Du Port, Dubai Marina, Autograph Collection Residences",Jumeirah Lakes Towers,Marina Mall,Burj Al Arab,Yes
+1791,Resortz Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1792,Reva Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1793,Riah Towers,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+1794,Rigel,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1795,Rijas Suites,Unknown,Unknown,Img World Adventures,No
+1796,Rise By Athlon 1,Unknown,Unknown,Unknown,No
+1797,Rise By Athlon 2,Unknown,Unknown,Unknown,No
+1798,Rise By Athlon 3,Unknown,Unknown,Unknown,No
+1799,Rise By Athlon 4,Unknown,Unknown,Unknown,No
+1800,Rise Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1801,Ritaj,Unknown,Unknown,Expo 2020 Site,No
+1802,Ritz Residence,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1803,Riva Residence,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+1804,Riverton House,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1805,Riviera Chalet,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1806,Rivo,Unknown,Unknown,Unknown,No
+1807,Riwa,Unknown,Unknown,Unknown,No
+1808,Roma Residences By Jrp,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1809,Rome 2 By Sd,Unknown,Unknown,Img World Adventures,No
+1810,Rome 3 By Sd,Unknown,Unknown,Img World Adventures,No
+1811,Rome By Sd,Unknown,Unknown,Img World Adventures,No
+1812,Roof Comfort,Unknown,Unknown,Img World Adventures,No
+1813,Rosalia Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1814,Rose Gold Residences By Zee Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1815,Rosehill,Unknown,Unknown,Unknown,No
+1816,Rosemont Residences,Unknown,Unknown,Unknown,No
+1817,Rosewell,Unknown,Unknown,Unknown,No
+1818,Rove Home Dubai Marina,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+1819,Rove Home Marasi Drive,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1820,Rove Home Residences By Irth,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1821,Roxana Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1822,Royal Amwaj,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+1823,Royal Oceanic Tower,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1824,Royal Park,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+1825,Royal Park South 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1826,Royal Regency,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1827,Royal Regency Suites,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1828,Royal Yacht Club Residence,Unknown,Unknown,Unknown,No
+1829,Royale Residence1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1830,Royale Residence2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1831,Rp Heights,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1832,Rr Grand,Unknown,Unknown,Expo 2020 Site,No
+1833,Ruby Residence,Unknown,Unknown,Img World Adventures,No
+1834,Rufi Gardens,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1835,Rukan,Unknown,Unknown,Unknown,No
+1836,Rukan 3,Unknown,Unknown,Unknown,No
+1837,Rukan Residence,Unknown,Unknown,Unknown,No
+1838,Rukan2,Unknown,Unknown,Unknown,No
+1839,Ryah Living By Alyakka,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1840,Ryze By Aum,Rashidiya Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+1841,S'Vn Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1842,S.P Oasis,Unknown,Unknown,Img World Adventures,No
+1843,Saas Hills,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1844,Saba 4,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1845,Saba Tower 2,Damac Properties,Marina Mall,Burj Al Arab,Yes
+1846,Saba Tower 3,Marina Mall Metro Station,Marina Mall,Burj Al Arab,Yes
+1847,Sadaat Tower,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1848,Saddlewood Park,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1849,Safeer Tower 1,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1850,Safeer Tower 2,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+1851,Safi Townhouses,Unknown,Unknown,Dubai Cycling Course,No
+1852,Sahara Meadows1,Unknown,Unknown,Al Makhtoum International Airport,No
+1853,Sahara Meadows2,Unknown,Unknown,Al Makhtoum International Airport,No
+1854,Sakura Gardens By Hre,Unknown,Unknown,Img World Adventures,No
+1855,Sama Townhouses,Unknown,Unknown,Unknown,No
+1856,Samana Avenue,Unknown,Unknown,Img World Adventures,No
+1857,Samana Barari Heights,Unknown,Unknown,Img World Adventures,No
+1858,Samana Barari Lagoons,Unknown,Unknown,Unknown,No
+1859,Samana Barari Views,Unknown,Unknown,Unknown,No
+1860,Samana Barari Views 2,Unknown,Unknown,Unknown,No
+1861,Samana Boulevard Heights,Unknown,Unknown,Img World Adventures,No
+1862,Samana Downtown One,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+1863,Samana Golf Avenue,Unknown,Unknown,Motor City,No
+1864,Samana Golf Views,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1865,Samana Green,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1866,Samana Hills,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1867,Samana Hills South,Unknown,Unknown,Dubai Parks And Resorts,No
+1868,Samana Hills South 2,Unknown,Unknown,Dubai Parks And Resorts,No
+1869,Samana Hills South 3,Unknown,Unknown,Dubai Parks And Resorts,No
+1870,Samana Ibiza,Unknown,Unknown,Img World Adventures,No
+1871,Samana Imperial Garden,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1872,Samana Ivy Gardens,Unknown,Unknown,Img World Adventures,No
+1873,Samana Ivy Gardens 2,Unknown,Unknown,Img World Adventures,No
+1874,Samana Lake Views,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1875,Samana Lake Views 2,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1876,Samana Miami,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1877,Samana Mykonos,Unknown,Unknown,Motor City,No
+1878,Samana Mykonos Signature,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1879,Samana Park Meadows,Unknown,Unknown,Img World Adventures,No
+1880,Samana Park Views,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1881,Samana Parkville,Unknown,Unknown,Img World Adventures,No
+1882,Samana Portofino,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1883,Samana Resorts,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1884,Samana Santorini,Unknown,Unknown,Motor City,No
+1885,Samana Sky Views,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1886,Samana Skyros,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1887,Samana South Haven,Unknown,Unknown,Dubai Parks And Resorts,No
+1888,Samana South Haven 2,Unknown,Unknown,Dubai Parks And Resorts,No
+1889,Samana Waves,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1890,Samana Waves 2,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1891,Samha Residence 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1892,Sanctuary By Prestige One,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1893,Sandoval Gardens,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1894,Sandoval Lane,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1895,Santorini Residences By Loutraki,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+1896,Sapphire 32 By Dar Alkarama,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1897,Sapphire Residence,Unknown,Unknown,Img World Adventures,No
+1898,Saray Prime Residence,Unknown,Unknown,Img World Adventures,No
+1899,Saria,Unknown,Unknown,Unknown,No
+1900,Sartoria,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1901,Savannah,Unknown,Unknown,Unknown,No
+1902,Sawa Residences,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+1903,Scala Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1904,Sea Coral By Next Realty,Unknown,Unknown,Unknown,No
+1905,Sea Legend One By Mvs Real Estate,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1906,Sea View Residence By Sama Mayas,Unknown,Unknown,Unknown,No
+1907,Seacliff By Imtiaz,Unknown,Unknown,Unknown,No
+1908,Seagate,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+1909,Seapoint,Unknown,Unknown,Unknown,No
+1910,Seascape,Unknown,Unknown,Unknown,No
+1911,Seaside By Prestige One,Unknown,Unknown,Unknown,No
+1912,Seasons Community- Autumn,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1913,Seasons Community- Summer,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1914,Selicon Star 2,Unknown,Unknown,Img World Adventures,No
+1915,Selora Residences,Unknown,Unknown,Unknown,No
+1916,Sensoria At Five Luxe,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+1917,Sera 1,Unknown,Unknown,Unknown,No
+1918,Sera 2,Unknown,Unknown,Unknown,No
+1919,Sera Gardens By Vision,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1920,Seraph By Wadan,Unknown,Unknown,Img World Adventures,No
+1921,Serena - Casa Viva,Unknown,Unknown,Hamdan Sports Complex,No
+1922,Serena Bella Casa,Unknown,Unknown,Hamdan Sports Complex,No
+1923,Serena Casa Dora,Unknown,Unknown,Hamdan Sports Complex,No
+1924,Serene Gardens 2 By Prescott,Unknown,Unknown,Unknown,No
+1925,Serene Gardens By Prescott,Unknown,Unknown,Unknown,No
+1926,Serenia District - East,Unknown,Unknown,Unknown,No
+1927,Serenia District - West,Unknown,Unknown,Unknown,No
+1928,Serenia Living,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1929,Serenia Residences The Palm,Al Sufouh,Mall Of The Emirates,Burj Al Arab,Yes
+1930,Serenity Lakes 5,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1931,Sereno Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1932,Serenova,Unknown,Unknown,Img World Adventures,No
+1933,Serenz By Danube,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1934,Serra,Unknown,Unknown,Unknown,No
+1935,Serra Residence By Wujod,Unknown,Unknown,Img World Adventures,No
+1936,Seslia Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1937,Sevanam Crown,Unknown,Unknown,Img World Adventures,No
+1938,Seven City Jlt,Damac Properties,Marina Mall,Burj Al Arab,Yes
+1939,Seven Hotel And Apartments The Palm,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+1940,Seventh Heaven,Unknown,Unknown,Img World Adventures,No
+1941,Seventh Heaven - Ashjar,Unknown,Unknown,Img World Adventures,No
+1942,Shahrukhz Residences By Danube,Unknown,Unknown,Unknown,No
+1943,Shamal Residences 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1944,Shamal Terraces 1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1945,Shamal Terraces 2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1946,Shamal Waves,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1947,Shams Townhouses,Unknown,Unknown,Unknown,No
+1948,Sherena Residence,Unknown,Unknown,Img World Adventures,No
+1949,Sherena Residence 2,Unknown,Unknown,Img World Adventures,No
+1950,Shoaq,Unknown,Unknown,Unknown,No
+1951,Shorooq Land 2,Unknown,Unknown,Img World Adventures,No
+1952,Siana,Unknown,Unknown,Dubai Parks And Resorts,No
+1953,Sierra By Iman,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1954,Signature Lifestyle Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1955,Signature Livings,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1956,Signature Villas Xiv,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1957,Sikanta Residences,Unknown,Unknown,Unknown,No
+1958,Silena Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+1959,Silicon Avenue,Unknown,Unknown,Img World Adventures,No
+1960,Silicon Boulevard,Unknown,Unknown,Img World Adventures,No
+1961,Silicon Gate 1,Unknown,Unknown,Img World Adventures,No
+1962,Silicon Gate 3,Unknown,Unknown,Img World Adventures,No
+1963,Silicon Gates 4,Unknown,Unknown,Img World Adventures,No
+1964,Silicon Heights,Unknown,Unknown,Img World Adventures,No
+1965,Silicon Heights2,Unknown,Unknown,Img World Adventures,No
+1966,Silva,Unknown,Unknown,Unknown,No
+1967,Silver Park Residency,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+1968,Silverene,Jumeirah Lakes Towers,Marina Mall,Burj Al Arab,Yes
+1969,Silviana Park Living,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+1970,Siraj Tower,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1971,Siroya Gardens,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1972,Six Senses Residences Dubai Marina,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+1973,Sky Courts,Unknown,Unknown,Img World Adventures,No
+1974,Sky Gate Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1975,Sky Harmony By Peace Homes,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+1976,Sky Level 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1977,Sky Line By Peace Homes,Unknown,Unknown,Img World Adventures,No
+1978,Sky Livings By Peace Homes,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1979,Sky View Tower,Dubai Marina,Marina Mall,Burj Al Arab,Yes
+1980,Sky Vista By Peace Homes,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+1981,Skyhills Astra By Hre,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1982,Skyhills I By Hre,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+1983,Skyhills Ii By Hre,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1984,Skyhills Iii By Hre,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1985,Skyscape,Unknown,Unknown,Unknown,No
+1986,Skyvue,Unknown,Unknown,Unknown,No
+1987,Skyz By Danube,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+1988,Sls Dubai,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1989,Sobha Central,Unknown,Unknown,Unknown,No
+1990,Sobha Central Phase I,Harbour Tower,Marina Mall,Sports City Swimming Academy,Yes
+1991,Sobha Central Phase Ii,Harbour Tower,Marina Mall,Sports City Swimming Academy,Yes
+1992,Sobha Creek Vista Heights,Unknown,Unknown,Unknown,No
+1993,Sobha Creek Vistas,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1994,Sobha Creek Vistas Grande,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1995,Sobha Creek Vistas Reserve,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1996,Sobha Daffodil,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+1997,Sobha Hartland - Crest Grande,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+1998,Sobha Hartland - The Crest,Unknown,Unknown,Unknown,No
+1999,Sobha Hartland Estates - Townhouses,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2000,Sobha Hartland Greens - Phase Iii,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2001,Sobha Hartland Greens Phase Ii,Unknown,Unknown,Unknown,No
+2002,Sobha Hartland Greens- Phase I,Unknown,Unknown,Unknown,No
+2003,Sobha Hartland One Park Avenue,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2004,Sobha Hartland Waves,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2005,Sobha Hartland Waves Grande,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2006,Sobha Hartland Waves Opulence,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2007,Sobha One,Unknown,Unknown,Unknown,No
+2008,Sobha Orbis,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2009,Sobha Seahaven Tower A,Unknown,Unknown,Unknown,No
+2010,Sobha Seahaven Tower B & C,Unknown,Unknown,Unknown,No
+2011,Sobha Skyparks,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+2012,Sobha Solis,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2013,Society House Downtown Dubai,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2014,Socio,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Burj Al Arab,Yes
+2015,Soho The Berkeley,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+2016,Sol Bay,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2017,Sol Levante,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2018,Sol Luxe,Financial Centre,Dubai Mall,Burj Khalifa,Yes
+2019,Sol Terra Casa I,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2020,Sola Residences,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2021,Solanki One,Unknown,Unknown,Img World Adventures,No
+2022,Solara Tower Dubai,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2023,Solcasa Residence,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+2024,Solen Residence By Jamal Living,Unknown,Unknown,Img World Adventures,No
+2025,Solitaire Cascades,Unknown,Unknown,Img World Adventures,No
+2026,Soma Residences,Unknown,Unknown,Unknown,No
+2027,Somerset Mews,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2028,Sonate Residences By Condor,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2029,Sorrento,Unknown,Unknown,Unknown,No
+2030,Soul By Vision,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2031,Soulever' By Beyond,Unknown,Unknown,Unknown,No
+2032,South Bay 1,Unknown,Unknown,Unknown,No
+2033,South Bay 2,Unknown,Unknown,Unknown,No
+2034,South Bay 3 Premium,Unknown,Unknown,Unknown,No
+2035,South Bay 4 Premium,Unknown,Unknown,Unknown,No
+2036,South Bay 5 Premium,Unknown,Unknown,Unknown,No
+2037,South Bay 6 Premium,Unknown,Unknown,Unknown,No
+2038,South Garden A,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2039,South Garden B,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2040,South Garden C,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2041,South Garden D,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2042,South Garden E,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2043,South Living,Unknown,Unknown,Expo 2020 Site,No
+2044,South Lofts By Premier Choice,Unknown,Unknown,Dubai Parks And Resorts,No
+2045,South Park Residences 2 By Wellington,Unknown,Unknown,Al Makhtoum International Airport,No
+2046,South Park Residences By Wellington,Uae Exchange Metro Station,Unknown,Al Makhtoum International Airport,Yes
+2047,South Square,Unknown,Unknown,Unknown,No
+2048,Sparkle Towers,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+2049,Sparklz By Danube,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2050,Spica,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2051,Sports View Residence 2 By Al Helal Al Zahaby,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2052,Sports View Residence By Al Helal Al Zahaby,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2053,Sportz By Danube,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2054,Squarex One,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2055,Squarex Residence,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2056,Stadium Point,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2057,Stamn One,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2058,Stamn Yuni,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+2059,Starlight Park,Unknown,Unknown,Img World Adventures,No
+2060,Starz Tower By Danube,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2061,Stax,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2062,Stella Maris,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2063,Stellar Axis By Ajmal Estate Developers,Unknown,Unknown,Unknown,No
+2064,Stonehenge Residences,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2065,Stonehenge Residences 2,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2066,Stories By Mirfa,Unknown,Unknown,Expo 2020 Site,No
+2067,Studio One,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2068,Suberbia,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2069,Sukoon By Nuri,Unknown,Unknown,Unknown,No
+2070,Sulafa Tower,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+2071,Sun Point Dubai,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2072,Sunbliss Residences By Purvanchal Real Estate Developers,Unknown,Unknown,Unknown,No
+2073,Suncity Homes,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2074,Sunlight Homes,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2075,Sunridge,Unknown,Unknown,Unknown,No
+2076,Sunrise Bay,Unknown,Unknown,Unknown,No
+2077,Sunrise Boulevard 10,Unknown,Unknown,Img World Adventures,No
+2078,Sunrise Legend,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2079,Sunset Bay Five By Imtiaz,Unknown,Unknown,Unknown,No
+2080,Sunset Bay Four By Imtiaz,Unknown,Unknown,Unknown,No
+2081,Sunset Bay Grand By Imtiaz,Unknown,Unknown,Unknown,No
+2082,Sunset Bay One By Imtiaz,Unknown,Unknown,Unknown,No
+2083,Sunset Bay Three By Imtiaz,Unknown,Unknown,Unknown,No
+2084,Sunset Bay Two By Imtiaz,Unknown,Unknown,Unknown,No
+2085,Sunset Gardens,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2086,Sunvale,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2087,Sur La Mer 2,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+2088,Syann Park1,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2089,Symbolic Alpha,Unknown,Unknown,Img World Adventures,No
+2090,Symbolic Altus,Unknown,Unknown,Img World Adventures,No
+2091,Symbolic Aura,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2092,Symbolic Zen Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2093,Symphony,Unknown,Unknown,Dubai Cycling Course,No
+2094,Symphony By Chaimaa,Unknown,Unknown,Img World Adventures,No
+2095,Tabeer 1,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2096,Taiyo Residences,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2097,Takaya,Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+2098,Talea,Unknown,Unknown,Unknown,No
+2099,Tanaro,Nakheel Metro Station,Marina Mall,Burj Al Arab,Yes
+2100,Taormina Village 1,Unknown,Unknown,Unknown,No
+2101,Taraf 2 Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2102,Taraf 3 Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2103,Tavora Residences By Jhk Heights Real Estate Development,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2104,Tennis Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2105,Tenora,Unknown,Unknown,Expo 2020 Site,No
+2106,Terhab Hotel & Towers At Jumeirah Village Triangle,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2107,Terra Gardens,Unknown,Unknown,Unknown,No
+2108,Terra Golf Collection,Unknown,Unknown,Unknown,No
+2109,Terra Heights,Uae Exchange Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2110,Terra Tower,Unknown,Unknown,Unknown,No
+2111,Terra Woods,Unknown,Unknown,Unknown,No
+2112,Terraces Marasi Drive,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2113,Terrazzo Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2114,Tessera,Unknown,Unknown,Expo 2020 Site,No
+2115,Tetris Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2116,The 100,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2117,The 118,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2118,The 50,Unknown,Unknown,Img World Adventures,No
+2119,The 8,Mina Seyahi,Marina Mall,Burj Al Arab,Yes
+2120,The Address Dubai Opera,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+2121,The Anwa By Omniyat,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+2122,The Archive By Imtiaz,Unknown,Unknown,Img World Adventures,No
+2123,The Atlantic,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+2124,The Atria,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2125,The Autograph,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2126,The Autograph-I Series,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2127,The Autograph-S Series,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2128,The Baltimore,Unknown,Unknown,Unknown,No
+2129,The Beachfront Villas By Ellington,Unknown,Unknown,Unknown,No
+2130,The Belvedere,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2131,The Borough,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2132,The Boulevard By Prestige One,Unknown,Unknown,Img World Adventures,No
+2133,The Bridge,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2134,The Brooks At Sobha Sanctuary,Unknown,Unknown,Unknown,No
+2135,The Caden By Prescott,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2136,The Cape,Unknown,Unknown,Unknown,No
+2137,The Central Downtown,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2138,The Collection By Naser,Unknown,Unknown,Img World Adventures,No
+2139,The Collective,Unknown,Unknown,Unknown,No
+2140,The Community - Sports Arena,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2141,The Community Motor City,Dubai Internet City,Mall Of The Emirates,Motor City,Yes
+2142,The Corner,Unknown,Unknown,Img World Adventures,No
+2143,The Cosmopolitan,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2144,The Court,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2145,The Cove,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+2146,The Cove Ll,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+2147,The Crescent,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2148,The Crestmark,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2149,The Cube Quarter Residences,Unknown,Unknown,Img World Adventures,No
+2150,The Derby Residence 2&3,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2151,The Diamond,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2152,The Diplomat Residences,Unknown,Unknown,Dubai Cycling Course,No
+2153,The Distinction,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2154,The Dubai Creek Residences,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+2155,The Dubai Mall,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+2156,The Dunes,Unknown,Unknown,Img World Adventures,No
+2157,The East Crest By Meteora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2158,The Edge,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2159,The Edit At D3,Unknown,Unknown,Unknown,No
+2160,The Eighty Three,Unknown,Unknown,Expo 2020 Site,No
+2161,The Element At Sobha One,Unknown,Unknown,Unknown,No
+2162,The Elysian,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+2163,The Eugene Townhouses,Unknown,Unknown,Global Village,No
+2164,The Fields At D11 - Mbrmc,Unknown,Unknown,Img World Adventures,No
+2165,The Fifth Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2166,The Grand,Creek Metro Station,Dubai Mall,Dubai International Airport,Yes
+2167,The Grandala,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2168,The Greens At Sobha Sanctuary,Unknown,Unknown,Unknown,No
+2169,The Grove By Iman,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Global Village,Yes
+2170,The Hamilton,Unknown,Unknown,Unknown,No
+2171,The Harmony,Unknown,Unknown,Unknown,No
+2172,The Haven,Unknown,Unknown,Img World Adventures,No
+2173,The Haven Garden,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2174,The Haven Ii,Unknown,Unknown,Img World Adventures,No
+2175,The Haven Iii,Unknown,Unknown,Img World Adventures,No
+2176,The Haven Residences,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2177,The Highbury,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2178,The Highgrove,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2179,The Hillgate,Unknown,Unknown,Img World Adventures,No
+2180,The Hills,Damac Properties,Marina Mall,Burj Al Arab,Yes
+2181,The Hub Residences By Zazen,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2182,The Hudson,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2183,The Ivy,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2184,The Lakes Ghadeer,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2185,The Lakes Zulal,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2186,The Lakeshore Villas By Ellington,Unknown,Unknown,Unknown,No
+2187,The Maiden Residence,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2188,The Matrix,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2189,The Mayfair,Unknown,Unknown,Unknown,No
+2190,The Medalist,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2191,The Meriva Collection,Unknown,Unknown,Unknown,No
+2192,The Mural,Unknown,Unknown,Unknown,No
+2193,The Nook,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2194,The One Jbr,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+2195,The Onyx,Dubai Internet City,Marina Mall,Burj Al Arab,Yes
+2196,The Opus By Omniyat,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2197,The Orchard Place,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2198,The Orchard Place - Tower C,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2199,The Orchard Place- Towers D&E,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2200,The Pad,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2201,The Palm Tower,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+2202,The Paragon By Igo,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2203,The Pier,Al Ghubaiba Metro Station,Dubai Mall,Burj Khalifa,Yes
+2204,The Point,Jumeirah Beach Residency,Marina Mall,Burj Al Arab,Yes
+2205,The Polo Residence,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2206,The Portman,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2207,The Pulse Beachfront 2,Unknown,Unknown,Unknown,No
+2208,The Pulse Beachfront 3,Unknown,Unknown,Unknown,No
+2209,The Pulse Boulevard Apartments,Unknown,Unknown,Expo 2020 Site,No
+2210,The Pulse Boulevard Apartments - C3,Unknown,Unknown,Expo 2020 Site,No
+2211,The Pulse Boulevard Apartments-C1,Unknown,Unknown,Expo 2020 Site,No
+2212,The Pulse Residence,Unknown,Unknown,Expo 2020 Site,No
+2213,The Pulse Residence Icon,Unknown,Unknown,Expo 2020 Site,No
+2214,The Pulse Residence Park,Unknown,Unknown,Expo 2020 Site,No
+2215,The Pulse Residence Plaza,Unknown,Unknown,Expo 2020 Site,No
+2216,The Pulse Villas,Unknown,Unknown,Expo 2020 Site,No
+2217,The Pulse Villas 2,Unknown,Unknown,Unknown,No
+2218,The Pulse- Beachfront,Unknown,Unknown,Unknown,No
+2219,The Quayside,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2220,The Regent,Unknown,Unknown,Unknown,No
+2221,The Residence At Business Central,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2222,The Residence By Prestige One,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2223,The Residences,Damac Properties,Marina Mall,Burj Al Arab,Yes
+2224,The Residences At Marina Gate 1,Marina Towers,Marina Mall,Burj Al Arab,Yes
+2225,The Residences At Marina Gate 2,Marina Towers,Marina Mall,Burj Al Arab,Yes
+2226,The Residences At The Dubai Beach Edition,Unknown,Unknown,Unknown,No
+2227,The Roof Residence,Business Bay Metro Station,Dubai Mall,Img World Adventures,Yes
+2228,The S Tower,Dubai Internet City,Marina Mall,Burj Al Arab,Yes
+2229,The Signature,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2230,The Spark By Esnaad,Unknown,Unknown,Img World Adventures,No
+2231,The Spirit,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2232,The Square,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2233,"The St. Regis Residences, Downtown Dubai",Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+2234,The Stella Residences,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2235,The Sterling East House,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2236,The Sterling West House,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2237,The Sustainable City,Unknown,Unknown,Dubai Cycling Course,No
+2238,The Terraces,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2239,The Tides By Amis,Unknown,Unknown,Unknown,No
+2240,The V Tower,Unknown,Unknown,Img World Adventures,No
+2241,The Valley - Alana,Unknown,Unknown,Unknown,No
+2242,The Valley - Alva,Unknown,Unknown,Unknown,No
+2243,The Valley - Avena,Unknown,Unknown,Unknown,No
+2244,The Valley - Avena 2,Unknown,Unknown,Unknown,No
+2245,The Valley - Eden,Unknown,Unknown,Unknown,No
+2246,The Valley - Elea,Unknown,Unknown,Unknown,No
+2247,The Valley - Elora,Unknown,Unknown,Unknown,No
+2248,The Valley - Elva,Unknown,Unknown,Unknown,No
+2249,The Valley - Farm Grove,Unknown,Unknown,Unknown,No
+2250,The Valley - Farm Grove 2,Unknown,Unknown,Unknown,No
+2251,The Valley - Kaia,Unknown,Unknown,Unknown,No
+2252,The Valley - Lillia,Unknown,Unknown,Unknown,No
+2253,The Valley - Nima,Unknown,Unknown,Unknown,No
+2254,The Valley - Orania,Unknown,Unknown,Unknown,No
+2255,The Valley - Rivana,Unknown,Unknown,Unknown,No
+2256,The Valley - Rivera,Unknown,Unknown,Unknown,No
+2257,The Valley - Talia,Unknown,Unknown,Unknown,No
+2258,The Valley - Velora,Unknown,Unknown,Unknown,No
+2259,The Valley - Velora 2,Unknown,Unknown,Unknown,No
+2260,The Valley - Venera,Unknown,Unknown,Unknown,No
+2261,The Valley - Vindera,Unknown,Unknown,Unknown,No
+2262,The Valley-Nara,Unknown,Unknown,Unknown,No
+2263,The Veranda Collection 1,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2264,The Veranda Collection 2,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2265,The Vogue,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2266,The Vybe,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2267,The Vyne Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2268,The Water Front,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2269,The Watercrest By Ellington,Unknown,Unknown,Img World Adventures,No
+2270,The Waterway By Prestige One,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2271,The Weave,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2272,The Wilds Residences,Unknown,Unknown,Unknown,No
+2273,The Willows Residences,Unknown,Unknown,Unknown,No
+2274,The Wind Tower I,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2275,The Wind Tower Ii,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2276,The Wings,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2277,The Woodland Residences,Unknown,Unknown,Unknown,No
+2278,The Woods,Unknown,Unknown,Unknown,No
+2279,The Wow Tower,Unknown,Unknown,Img World Adventures,No
+2280,The Zen,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2281,Thyme,Unknown,Unknown,Unknown,No
+2282,Tiara Residence,Knowledge Village,Marina Mall,Burj Al Arab,Yes
+2283,Tiger Sky Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2284,Tilal Binghatti,Unknown,Unknown,Unknown,No
+2285,Timber Terrace,Unknown,Unknown,Expo 2020 Site,No
+2286,Time 1,Unknown,Unknown,Img World Adventures,No
+2287,Time 2,Unknown,Unknown,Img World Adventures,No
+2288,Time 3,Unknown,Unknown,Img World Adventures,No
+2289,Timez By Danube,Unknown,Unknown,Img World Adventures,No
+2290,Tivanno Residence,Unknown,Unknown,Unknown,No
+2291,Tomorrow 166,Unknown,Unknown,Unknown,No
+2292,Tonino Lamborghini Residences,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2293,Topaz Residences 1,Unknown,City Centre Mirdif,Img World Adventures,No
+2294,Topaz Residences 2,Unknown,City Centre Mirdif,Unknown,No
+2295,Topaz Residences 3,Unknown,Unknown,Img World Adventures,No
+2296,Torch Tower,Marina Towers,Marina Mall,Burj Al Arab,Yes
+2297,Torino By Oro24,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2298,Tower 108,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2299,Town Square Hayat,Unknown,Unknown,Dubai Cycling Course,No
+2300,Town Square Jenna And Warda,Unknown,Unknown,Dubai Cycling Course,No
+2301,Town Square Safi,Unknown,Unknown,Dubai Cycling Course,No
+2302,Town Square Zahra,Unknown,Unknown,Dubai Cycling Course,No
+2303,Trafalgar Central,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2304,Trafford Residence,Unknown,Unknown,Expo 2020 Site,No
+2305,Treppan Serenique Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+2306,Treppan Tower,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2307,Tresora By Wadan,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2308,Trevino,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2309,Tria By Deyaar,Unknown,Unknown,Img World Adventures,No
+2310,Trident Grand,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+2311,Trillionaire Residences By Binghatti,Unknown,Unknown,Unknown,No
+2312,Trillium Heights,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2313,Trinity By Karma,Unknown,Unknown,Unknown,No
+2314,Trump Tower,Financial Centre,Dubai Mall,Burj Khalifa,Yes
+2315,Trussardi Residences,Unknown,Unknown,Unknown,No
+2316,Trussardi Residences 2,Unknown,Unknown,Unknown,No
+2317,Tulip Oasis 10,Unknown,Unknown,Unknown,No
+2318,Tulip Oasis 11,Unknown,Unknown,Img World Adventures,No
+2319,Tulip Park,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2320,Tuscan Residence 1,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2321,Tuscan Residences1 - Arezzo,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2322,Tuscan Residences1 - Siena,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2323,Two Towers,Dubai Internet City,Mall Of The Emirates,Burj Al Arab,Yes
+2324,U-Bora Towers,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2325,Uh East By Ellington,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2326,Uh West By Ellington,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2327,Una,Unknown,Unknown,Dubai Cycling Course,No
+2328,Uniestate Millennium Tower,Unknown,Unknown,Img World Adventures,No
+2329,Uniestate Prime Tower,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2330,Uniestate Sports Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2331,Uniestate Supreme Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2332,Unknown project,Harbour Tower,Marina Mall,Sports City Swimming Academy,Yes
+2333,Upper Crest,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2334,Upside Living,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2335,Urban Life,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2336,Urban Oasis,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2337,Urban Park Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2338,Urbana,Unknown,Unknown,Al Makhtoum International Airport,No
+2339,Urbana Ii,Unknown,Unknown,Al Makhtoum International Airport,No
+2340,Urbana Iii,Unknown,Unknown,Al Makhtoum International Airport,No
+2341,V1Ter Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2342,V2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2343,V3,Damac Properties,Marina Mall,Burj Al Arab,Yes
+2344,Val By Kasco,Creek Metro Station,City Centre Mirdif,Dubai International Airport,Yes
+2345,Valencia,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2346,Valia,Unknown,Unknown,Unknown,No
+2347,Valo,Unknown,Unknown,Unknown,No
+2348,Valore,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2349,Valores Residences,Energy Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2350,Vayla Residences,Unknown,Unknown,Unknown,No
+2351,Veda By Aum One Real Estate Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2352,Vedaire Residences,Unknown,Unknown,Unknown,No
+2353,Vega,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2354,Vela Viento By Omniyat,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2355,Velos Residence,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2356,Ventana Residences,Unknown,Unknown,Unknown,No
+2357,Vento Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2358,Veona By Gutti,Unknown,Unknown,Img World Adventures,No
+2359,Vera Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2360,Verano By Prescott,Unknown,Unknown,Motor City,No
+2361,Verdana (Phase 1),Unknown,Unknown,Unknown,No
+2362,Verdana 10,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2363,Verdana 2,Unknown,Unknown,Unknown,No
+2364,Verdana 3,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2365,Verdana 4,Unknown,Unknown,Unknown,No
+2366,Verdana 5,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2367,Verdana 6,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2368,Verdana 7,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2369,Verdana 8,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2370,Verdana 9,Danube Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2371,Verdana Residence,Unknown,Unknown,Unknown,No
+2372,Verdana Residence 10,Unknown,Unknown,Unknown,No
+2373,Verdana Residence 2,Unknown,Unknown,Unknown,No
+2374,Verdana Residence 3,Unknown,Unknown,Unknown,No
+2375,Verdana Residence 4,Unknown,Unknown,Unknown,No
+2376,Verdana Residence 5,Unknown,Unknown,Unknown,No
+2377,Verdana Residence 6,Unknown,Unknown,Unknown,No
+2378,Verdana Residence 7,Unknown,Unknown,Unknown,No
+2379,Verdana Residence 8,Unknown,Unknown,Unknown,No
+2380,Verdana Residence 9,Unknown,Unknown,Unknown,No
+2381,Verdana(Phase 2),Unknown,Unknown,Unknown,No
+2382,Verdania 1,Unknown,Unknown,Img World Adventures,No
+2383,Verdania 2,Unknown,Unknown,Img World Adventures,No
+2384,Verdania 4,Unknown,Unknown,Img World Adventures,No
+2385,Verde By Sobha,Marina Mall Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2386,Verde By Vision,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2387,Verdes By Haven 1,Unknown,Unknown,Unknown,No
+2388,Verdes By Haven 2,Unknown,Unknown,Unknown,No
+2389,Verve City Walk,Unknown,Unknown,Unknown,No
+2390,Vestoria Bay,Unknown,Unknown,Unknown,No
+2391,Vibe,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2392,Viceroy Hotel Resorts Residences,Palm Jumeirah,Marina Mall,Burj Al Arab,Yes
+2393,Victoria Residency,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2394,Vida Dubai Mall,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2395,Vida Residences Club Point,Unknown,Unknown,Unknown,No
+2396,Vida Residences Dubai Hills Estate,Unknown,Unknown,Unknown,No
+2397,Vida Residences Dubai Marina,Jumeirah Lakes Towers,Marina Mall,Burj Al Arab,Yes
+2398,Vida Residences Hillside,Unknown,Unknown,Unknown,No
+2399,Viera Residences,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2400,Views Vii By Golden Woods,Unknown,Unknown,Unknown,No
+2401,Viewz 1 By Danube,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2402,Viewz 2 By Danube,Jumeirah Lakes Towers,Marina Mall,Sports City Swimming Academy,Yes
+2403,Villa Amalfi,Business Bay Metro Station,Dubai Mall,Burj Khalifa,Yes
+2404,Villa Del Brunello Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+2405,Villa Del Divos Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+2406,Villa Del Gavi Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+2407,Villa Dell Arte,Unknown,Unknown,Unknown,No
+2408,Villa Myra,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2409,Villa Pera,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2410,Villanova Amaranta,Unknown,Unknown,Img World Adventures,No
+2411,Villanova Amaranta 3,Unknown,Unknown,Img World Adventures,No
+2412,Villanova Amaranta A,Unknown,Unknown,Img World Adventures,No
+2413,Villanova Amaranta B,Unknown,Unknown,Img World Adventures,No
+2414,Villea West,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2415,Vincitore Aqua Dimore,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+2416,Vincitore Aqua Flora,First Abu Dhabi Bank Metro Station,Mall Of The Emirates,Motor City,Yes
+2417,Vincitore Benessere,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2418,Vincitore Boulevard,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2419,Vincitore Dolce Vita,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2420,Vincitore Palacio,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2421,Vincitore Volare,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2422,Vincitore Wellness Estate,Unknown,Unknown,Img World Adventures,No
+2423,Vio Residences,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2424,Violet Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2425,Viridian,Unknown,Unknown,Unknown,No
+2426,Vision Iconic,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2427,Vista By Prestige One,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2428,Vista By Vision,Unknown,Unknown,Unknown,No
+2429,Vista Ridge,Unknown,Unknown,Unknown,No
+2430,Vistara House,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2431,Vistara House 2,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Expo 2020 Site,Yes
+2432,Vita Grande By Meteora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2433,Vitality Residence,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2434,Vivanti Residences By Meteora,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2435,Vivid Tower,Harbour Tower,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2436,Vivida Residences,Unknown,Unknown,Expo 2020 Site,No
+2437,Voi Residence By Hvm Living,Unknown,Unknown,Expo 2020 Site,No
+2438,Volga Tower,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2439,Volna By Kasco,Al Jadaf Metro Station,Dubai Mall,Dubai International Airport,Yes
+2440,Volta Tower,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Burj Khalifa,Yes
+2441,Voxa Residences,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2442,Vue By Crystal Bay,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2443,Vue Doree,Unknown,Unknown,Unknown,No
+2444,Vyb,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2445,W Residences At Dubai Harbour,Unknown,Unknown,Unknown,No
+2446,W Residences Dubai - The Palm,Jumeirah Beach Resdency,Marina Mall,Burj Al Arab,Yes
+2447,Waada - Altura 1,Unknown,Unknown,Unknown,No
+2448,Waada - Altura 2,Unknown,Unknown,Unknown,No
+2449,Waada - Cascada 1,Unknown,Unknown,Unknown,No
+2450,Waada - Cascada 2,Unknown,Unknown,Unknown,No
+2451,Waada - Rayhan 1,Unknown,Unknown,Unknown,No
+2452,Waada- Raiha,Unknown,Unknown,Unknown,No
+2453,Wadi 645,Unknown,Unknown,Img World Adventures,No
+2454,Wadi Hills By Hre,Unknown,Unknown,Img World Adventures,No
+2455,Wadi Tower,Unknown,Unknown,Img World Adventures,No
+2456,Wadi Villas By Arista,Unknown,Unknown,Unknown,No
+2457,Waha Living By Al Yakka,Trade Centre Metro Station,Dubai Mall,Burj Khalifa,Yes
+2458,Waref Residences By Sido Development,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2459,Water'S Edge,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2460,Wavez Residence,Unknown,Unknown,Img World Adventures,No
+2461,Welcome Residency,Sharaf Dg Metro Station,Mall Of The Emirates,Motor City,Yes
+2462,Wellington Grand Villas,Unknown,Unknown,Unknown,No
+2463,Wellington Ocean By Ank Motiwala Developments,Unknown,Unknown,Unknown,No
+2464,Wellington Ocean Walk,Unknown,Unknown,Unknown,No
+2465,West 5 Residences,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2466,West Avenue,Jumeirah Lakes Towers,Marina Mall,Burj Al Arab,Yes
+2467,West Bay Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2468,West Five Business Bay Residences,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2469,West Wharef Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2470,Westar Altair,Unknown,Unknown,Expo 2020 Site,No
+2471,Westar Azure,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2472,Westar Les Maisonettes,Dubai Internet City,Mall Of The Emirates,Sports City Swimming Academy,Yes
+2473,Westar Reflection,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2474,Westar Terrace  Garden,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2475,Weston,Unknown,Unknown,Img World Adventures,No
+2476,Westwood By Imtiaz,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2477,Westwood Grande By Imtiaz,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2478,Westwood Grande Ii By Imtiaz,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2479,Weybridge Gardens,Unknown,Unknown,Img World Adventures,No
+2480,Weybridge Gardens 2,Unknown,Unknown,Img World Adventures,No
+2481,Weybridge Gardens 3,Unknown,Unknown,Img World Adventures,No
+2482,Weybridge Gardens 5,Unknown,Unknown,Unknown,No
+2483,Whitecliffs Residences,Palm Deira Metro Stations,Unknown,Dubai International Airport,Yes
+2484,Whitestone Residence,Emirates Towers Metro Station,Dubai Mall,Burj Khalifa,Yes
+2485,Wilton Park Residences,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2486,Wilton Terraces,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2487,Windsor House,Unknown,Unknown,Unknown,No
+2488,Windsor House Ii,Unknown,Unknown,Unknown,No
+2489,Windsor Manor,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes
+2490,Winner Tower,Damac Properties,Marina Mall,Sports City Swimming Academy,Yes
+2491,Woodland Crest,Unknown,Unknown,Unknown,No
+2492,Woodland Terraces,Unknown,Unknown,Img World Adventures,No
+2493,Wynwood Horizon By Imtiaz,Creek Metro Station,Dubai Mall,Downtown Dubai,Yes
+2494,Wynwood Residences By Imtiaz,Unknown,Unknown,Unknown,No
+2495,X11,Unknown,Unknown,Unknown,No
+2496,Xenia Residence,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2497,Yigo26,Rashidiya Metro Station,City Centre Mirdif,Unknown,Yes
+2498,Zada Tower,Business Bay Metro Station,Dubai Mall,Downtown Dubai,Yes
+2499,Zaya Zuha Island,Unknown,Unknown,Unknown,No
+2500,Zazen Acacia Residences,Unknown,Unknown,Unknown,No
+2501,Zazen Gardens,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2502,Zazen Ivy,Ibn Battuta Metro Station,Ibn-E-Battuta Mall,Sports City Swimming Academy,Yes
+2503,Zazen One,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2504,Zenith Residences,Unknown,Unknown,Unknown,No
+2505,Zenith Tower A1,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2506,Zenith Tower A2,Nakheel Metro Station,Marina Mall,Sports City Swimming Academy,Yes
+2507,Zenith Tower J1,Dubai Internet City,Marina Mall,Sports City Swimming Academy,Yes
+2508,Zephyra Residences,Unknown,Unknown,Unknown,No
+2509,Zubaida Residency,Unknown,Unknown,Img World Adventures,No
+2510,Zumurud Dubai Marina,Jumeirah Beach Residency,Marina Mall,Sports City Swimming Academy,Yes
+2511,Zyra Hills,Unknown,Unknown,Unknown,No
+2512,Zyra Vista Residences,Unknown,Unknown,Unknown,No
+2513,ِِAzizi Riviera 60,Buj Khalifa Dubai Mall Metro Station,Dubai Mall,Downtown Dubai,Yes

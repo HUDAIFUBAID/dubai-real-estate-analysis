@@ -1,0 +1,21 @@
+sale_type_key,offplan_ready,freehold,procedure
+1,Off-Plan,Free Hold,Lease to Own Registration Pre-Registration
+2,Off-Plan,Free Hold,Sell - Pre registration
+3,Off-Plan,Non Free Hold,Development Registration Pre-Registration
+4,Off-Plan,Non Free Hold,Sell - Pre registration
+5,Off-Plan,Non Free Hold,Sell Development - Pre Registration
+6,Ready,Free Hold,Delayed Sell
+7,Ready,Free Hold,Delayed Sell Lease to Own Registration
+8,Ready,Free Hold,Development Registration
+9,Ready,Free Hold,Lease to Own Registration
+10,Ready,Free Hold,Sale
+11,Ready,Free Hold,Sale On Payment Plan
+12,Ready,Free Hold,Sell Development
+13,Ready,Non Free Hold,Delayed Development
+14,Ready,Non Free Hold,Delayed Sell
+15,Ready,Non Free Hold,Delayed Sell Development
+16,Ready,Non Free Hold,Development Registration
+17,Ready,Non Free Hold,Lease to Own Registration
+18,Ready,Non Free Hold,Lease to Own on Development Registration
+19,Ready,Non Free Hold,Sale
+20,Ready,Non Free Hold,Sell Development
