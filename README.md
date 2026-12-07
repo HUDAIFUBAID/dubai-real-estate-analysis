@@ -56,7 +56,7 @@ An end-to-end data analytics project on 123,294 home sales registered with the D
 6. Fixed line breaks hidden inside the parking column, which had broken the Power BI import
 
 ### Star schema
-![Star schema in Power BI](screenshots/04_star_schema.png)
+![Star schema in Power BI](screenshots/04_star_schema.ipynb.png)
 
 | Table | Rows | What it holds |
 |---|---|---|
